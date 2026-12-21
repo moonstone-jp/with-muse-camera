@@ -8,7 +8,7 @@ Dans l'image de la caméra ou une photo choisie, sa silhouette se tient découp�
 
 Les tenues viennent d'un dressing lié. À chaque ouverture, la caméra vérifie les nouvelles tenues et les importe, finies en présentoirs acryliques, pendant que la caméra reste utilisable. Si aucun espace ne contient encore de tenues, la première ouverture demande s'il faut créer un dressing.
 
-Si vous n’avez jamais créé de garde-robe, demandez dans la discussion : « Fais une nouvelle tenue et mets-la dans la garde-robe. » À chaque demande, de nouveaux vêtements s’ajoutent, et ils rejoignent les choix à la prochaine ouverture de l’appareil photo. Quand vous créez une garde-robe pour la première fois, et chaque fois que vous faites une nouvelle tenue, faites l’image de la tenue avec un fond transparent. Le fond étant transparent, la silhouette peut être découpée proprement le long de son contour et finie en présentoir en acrylique.
+Si vous n’avez jamais créé de garde-robe, demandez dans la discussion : « Fais une nouvelle tenue et mets-la dans la garde-robe. » À chaque demande, de nouveaux vêtements s’ajoutent, et ils rejoignent les choix à la prochaine ouverture de l’appareil photo.
 
 Neuf langues : japonais, anglais, français, chinois simplifié, chinois traditionnel, coréen, espagnol, italien et allemand. La première ouverture commence dans la langue de l'appareil ; les réglages montrent la langue et la version, et la langue s'y change à tout moment.
 
