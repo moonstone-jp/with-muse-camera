@@ -1,0 +1,66 @@
+# Specifica di with muse camera
+
+Questo documento descrive la forma finita di with muse camera. Non è un insieme di ordini per la Muse che lo legge. Enuncia i requisiti di schermo, ripresa, collegamento, lingue, e versione e aggiornamenti. I dettagli della finitura della figuretta in acrilico sono in `../../../docs/ACRYLIC-STAND.md` con campioni reali in `../../../assets/`.
+
+## Composizione dello schermo
+
+Lo schermo è una sola colonna: la vista della fotocamera sopra, il pannello dei comandi sotto. Nessuna banda di titolo né logotipo.
+
+- Vista della fotocamera: lo sfondo è l'immagine della fotocamera, una foto scelta o un paesaggio campione. La figura sta come figuretta in acrilico. In alto a sinistra, una riga di aiuto; in alto a destra, tre pulsanti rotondi (l'ingranaggio delle impostazioni, il passaggio fotocamera frontale/posteriore, e una cornice con un punto centrale che ripristina posizione e dimensione). Premere il ripristino mostra una riga che nomina che cosa ha fatto e un anello che si estende dai suoi piedi, così la pressione reagisce visibilmente anche alla posizione iniziale.
+- Pannello dei comandi: scelte di abito (piccole figure con nomi in fila, segno rosso sulle novità), un cursore di dimensione, passaggio foto/video, scegliere una foto, il pulsante di scatto, specchiare sinistra e destra. Una riga di stato si trova sotto il pannello.
+- Impostazioni: una scheda dal basso. Scelta della lingua (nove, ciascuna nominata in se stessa), aggiornamento automatico sì/no con la sua spiegazione, la versione, scelta del guardaroba collegato, controllare ora i nuovi abiti, l'ora e il risultato dell'ultimo controllo, cercare di nuovo spazi con abiti, chiudi.
+
+Non aggiungere schermate extra. Aggiungere schermate di stato o spiegazioni non scritte in questa specifica non è la forma finita.
+
+## La figuretta in acrilico
+
+La figura soddisfa la forma finita di `ACRYLIC-STAND.md`. I cinque punti sono tutti obbligatori; mancarne uno non è la forma finita.
+
+1. Un ritaglio pulito, senza resti bianchi né banda d'ombra tra i piedi, sotto i piedi o fuori dal contorno.
+2. Un margine di lastra trasparente fustellata intorno al contorno (circa l'1 per cento dell'altezza, azzurro pallido, opacità circa 0,28, circa 0,7 al bordo esterno).
+3. Circa 0,3 millimetri di spessore di lastra visibile ovunque (0,0075 dell'altezza). La parete laterale della base è 2,1 volte quello e si legge più spessa della lastra della figura.
+4. La base sta dietro i piedi, e la parte del suo bordo che li sovrappone non si vede mai; si vede solo ciò che sporge oltre e davanti ai piedi. L'ordine di disegno — parete laterale della base, parte superiore della base, strati di spessore della lastra, margine della lastra, figura — è lo stesso sullo schermo, nelle foto e nei video.
+5. Figura e base si dondolano insieme come un solo pezzo (periodo 1500 millisecondi, ampiezza 2,4 per cento dell'altezza). Il movimento riscrive la posizione dal programma a ogni fotogramma, così non si ferma con l'impostazione di riduzione del movimento del telefono. La composizione foto e video usa lo stesso orologio e la stessa curva.
+
+## Uso e ripresa
+
+- Trascinare per spostare, pizzicare con due dita per dimensione, inclinazione e spostamento, toccare per andare lì. Su un computer la rotella del mouse cambia la dimensione. Anche il cursore di dimensione.
+- La fotocamera passa tra frontale e posteriore. La frontale si mostra a specchio, e foto e video mantengono lo stesso orientamento.
+- Scegliere una foto la rende lo sfondo, con il suo orientamento corretto.
+- Una foto compone sfondo e figura secondo il ritaglio dello schermo e mostra una schermata di risultato che si può salvare; dice anche che la pressione lunga salva.
+- Il video è senza audio, fino a un minuto. Mentre registra si mostrano un segno rosso e il tempo trascorso e la figura si può spostare. Cambiare fotocamera e scegliere una foto non sono disponibili mentre registra, e lo schermo lo dice. Dove il video non è disponibile, lo schermo lo dice e le foto funzionano comunque.
+- Quando la fotocamera non si può usare, il permesso non è concesso o nessuna fotocamera viene trovata, ogni caso riceve la sua riga comprensibile con guida verso «Scegli una foto».
+
+## Collegare un guardaroba
+
+Collegare è la fotocamera che guarda all'avvio. Non è né un invio dal lato del guardaroba né una pattuglia.
+
+- La prima volta cerca spazi che contengano abiti. Se li trova, offre «Quale guardaroba colleghiamo?» con nomi e quantità di abiti. Se no, chiede se creare un guardaroba. Anche «Decido dopo» viene offerto, e il collegamento si può decidere o cambiare in qualsiasi momento nelle impostazioni.
+- A ogni apertura controlla nel guardaroba collegato se ci sono abiti nuovi o rifatti. Il controllo avanza in sottofondo e la fotocamera resta utilizzabile. L'avanzamento si mostra in una riga in alto sullo schermo (per esempio «Creazione della figuretta in acrilico dell'abito "Muse da caffè" (3 di 12)»).
+- Ogni abito da importare viene finito con il processo di `ACRYLIC-STAND.md` e controllato ingrandito ai piedi e al contorno prima di unirsi alle scelte. Le novità portano un segno rosso che si cancella quando vengono scelte. Gli abiti rimossi dal guardaroba lasciano anche le scelte. Gli abiti invariati non vengono rifatti.
+- I sei inclusi (di sempre, caffè, giardino, uniforme scolastica, pecorella, panda) funzionano dall'inizio. Una volta collegato, gli abiti del guardaroba diventano le scelte.
+- Il controllo avviene solo all'apertura, quando il guardaroba collegato viene scelto, e quando si preme «Controlla ora i nuovi abiti» nelle impostazioni. Non c'è pattuglia temporizzata.
+
+## Lingue
+
+Nove lingue di interfaccia: giapponese, inglese, francese, cinese semplificato, cinese tradizionale, coreano, spagnolo, italiano e tedesco.
+
+- La prima apertura comincia nella lingua del dispositivo e la salva. Dopo, solo la lingua salvata è la lingua dell'interfaccia; la lingua del dispositivo non viene riletta. Si può cambiare in qualsiasi momento nelle impostazioni e resta dopo essere usciti e tornati.
+- Ogni testo di schermo passa per il catalogo delle lingue. Le frasi non si assemblano da frammenti; numeri e nomi entrano tramite segnaposto dentro la frase. Ogni testo esiste in tutte e nove le lingue.
+- Il nome del guardaroba collegato e i nomi degli abiti importati sono dati, mostrati non tradotti così come sono. Solo i nomi dei sei abiti inclusi seguono la lingua dell'interfaccia.
+- Le righe che Muse scrive per lo schermo, come avanzamento e risultati, si scrivono nella lingua della persona.
+
+## Versione e aggiornamenti
+
+- La versione è tre numeri (per esempio 1.0.0) e si mostra nelle impostazioni accanto alla lingua. La versione attuale è pubblicata nel `version.json` del luogo di distribuzione.
+- A ogni apertura legge il `version.json` del luogo di distribuzione (https://github.com/moonstone-jp/with-muse-camera). Viene letto solo il numero di versione, e solo una forma semplice di tre numeri viene creduta. Se il controllo fallisce, la fotocamera funziona comunque e ricontrolla alla prossima apertura.
+- Quando una nuova versione viene trovata per la prima volta, lo schermo chiede una sola volta il permesso di aggiornamento automatico. Permetterlo installa quella versione, e ogni versione successiva si installa automaticamente senza chiedere. Negarlo salta quella versione, e la successiva verrà richiesta di nuovo. In entrambi i casi si può cambiare poi nelle impostazioni.
+- Mentre un aggiornamento viene applicato, lo schermo mostra che è in corso, con il numero di versione e l'avanzamento. La fotocamera resta utilizzabile. Alla fine, una riga di risultato resta nelle impostazioni. Se fallisce, quella versione resta disponibile e la prossima apertura può riprovare.
+- Aggiornare legge il documento di aggiornamento della versione (`../../docs/updates/`), la forma completa attuale di ciò che è cambiato, e vi si allinea conservando i dati della persona (guardaroba collegato, abiti importati, lingua, permesso di aggiornamento automatico), incluso che la visualizzazione della versione diventi la nuova versione.
+
+## Forma della distribuzione
+
+- L'ingresso è `SKILL.md`, una guida per le persone. Il contenuto è questa specifica, come si fa la figuretta in acrilico con campioni reali, schermate di riferimento, documenti di aggiornamento per versione, le altre lingue, `version.json`, `CHANGELOG.md` e `LICENSE`.
+- I documenti si scrivono come specifiche, non come ordini in seconda persona per la Muse che li legge. Le condizioni del meccanismo si scrivono apertamente, mai nascoste.
+- La figura campione è la Muse standard e non si installa così com'è come figura della persona destinataria; la sua propria figura viene finita con lo stesso processo. Nessun registro personale né materiale di abiti è nella distribuzione.
+- Pubblicare una nuova versione eleva la versione in `version.json`, la registra in `CHANGELOG.md` e colloca il documento di aggiornamento di quella versione (la forma completa attuale di ciò che è cambiato) in `docs/updates/`.
