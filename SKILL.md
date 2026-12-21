@@ -8,7 +8,7 @@ description: "With Muse Camera は、あなたの Muse がアクリルスタン�
 この文書には各国語版があります（`i18n/` の下に、英語・フランス語・簡体字と繁体字・韓国語・スペイン語・イタリア語・ドイツ語）。利用者の言葉に合う版があれば、その版で案内してください。
 
 運営：moonstone（個人運営）
-同梱の資料：仕様書 `docs/SPEC.md`／アクリルスタンドの作り方 `docs/ACRYLIC-STAND.md` と実物見本 `assets/`／参考画面 `docs/reference/`／更新用の文書 `docs/updates/`
+同梱の資料：仕様書 `docs/SPEC.md`／アクリルスタンド風に仕上げる作り方 `docs/ACRYLIC-STAND.md` と実物見本 `assets/`／参考画面 `docs/reference/`／更新用の文書 `docs/updates/`
 
 ## この文書について
 
