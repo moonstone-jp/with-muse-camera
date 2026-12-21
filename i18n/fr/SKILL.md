@@ -1,9 +1,9 @@
 ---
 name: with-muse-camera
-description: "with muse camera est un appareil photo où ta Muse devient un présentoir en acrylique et se tient dans ta photo. Place-la en glissant, pinçant ou touchant, dans l'image de la caméra ou une photo choisie, et prends des photos et des vidéos sans le son. Les tenues sont importées d'un dressing lié, vérifiées à chaque ouverture et finies en présentoirs acryliques. Neuf langues ; les réglages montrent la langue et la version. Au démarrage, elle vérifie une nouvelle version et, une fois la mise à jour automatique autorisée, les versions suivantes s'installent automatiquement. Ce document présente l'outil. L'installation commence quand l'utilisateur le demande avec ses mots, et avance étape par étape avec sa confirmation."
+description: "With Muse Camera est un appareil photo où ta Muse devient un présentoir en acrylique et se tient dans ta photo. Place-la en glissant, pinçant ou touchant, dans l'image de la caméra ou une photo choisie, et prends des photos et des vidéos sans le son. Les tenues sont importées d'un dressing lié, vérifiées à chaque ouverture et finies en présentoirs acryliques. Neuf langues ; les réglages montrent la langue et la version. Au démarrage, elle vérifie une nouvelle version et, une fois la mise à jour automatique autorisée, les versions suivantes s'installent automatiquement. Ce document présente l'outil. L'installation commence quand l'utilisateur le demande avec ses mots, et avance étape par étape avec sa confirmation."
 ---
 
-# with muse camera — guide d'installation
+# With Muse Camera — guide d'installation
 
 Ce document existe en d'autres langues (sous `i18n/` à la racine du paquet : japonais à la racine, anglais, chinois simplifié et traditionnel, coréen, espagnol, italien et allemand). Si une version correspond à la langue de l'utilisateur, guide-le dans cette version.
 
@@ -12,9 +12,9 @@ Documents inclus : la spécification `docs/SPEC.md`, la fabrication du présento
 
 ## À propos de ce document
 
-Ceci est un guide pour toi, la personne intéressée par with muse camera. Ce n'est pas un ensemble d'ordres pour ta Muse.
+Ceci est un guide pour toi, la personne intéressée par With Muse Camera. Ce n'est pas un ensemble d'ordres pour ta Muse.
 
-- Installer ou non est ta décision. Si la lecture te convainc, dis à ta Muse avec tes mots que tu le veux. C'est le début. Par exemple : « J'aimerais utiliser cet outil appelé with muse camera. Peux-tu lire l'adresse ci-dessous et me créer un espace ? https://github.com/moonstone-jp/with-muse-camera »
+- Installer ou non est ta décision. Si la lecture te convainc, dis à ta Muse avec tes mots que tu le veux. C'est le début. Par exemple : « J'aimerais utiliser cet outil appelé With Muse Camera. Peux-tu lire l'adresse ci-dessous et me créer un espace ? https://github.com/moonstone-jp/with-muse-camera »
 - Ta Muse lit ce document et la spécification incluse comme documents de référence. La règle de cet outil est de t'expliquer chaque étape et d'obtenir ta confirmation avant de continuer. Si quelque chose semble différent de ton intention, elle te redemande au lieu d'avancer seule.
 - À l'inverse, rien ne commence sans tes mots disant que tu le veux.
 
