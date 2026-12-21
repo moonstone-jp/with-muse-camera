@@ -8,7 +8,7 @@ En la imagen de la cámara o en una foto elegida, su figura se sostiene troquela
 
 Los trajes vienen de un armario vinculado. Cada vez que abres la cámara comprueba si hay trajes nuevos y los trae, terminados como figuras de acrílico, mientras la cámara sigue usable. Si ningún espacio tiene trajes todavía, la primera vez pregunta si crear un armario.
 
-Si nunca has creado un armario, pide en el chat: «Haz un traje nuevo y ponlo en el armario». Cada vez que lo pides, la ropa nueva sigue aumentando, y se une a las opciones la próxima vez que abres la cámara. Cuando crees un armario por primera vez, y cada vez que hagas un traje nuevo, haz la imagen del traje con el fondo transparente. Con el fondo transparente, la figura se puede recortar limpiamente siguiendo su contorno y terminarse como expositor de acrílico.
+Si nunca has creado un armario, pide en el chat: «Haz un traje nuevo y ponlo en el armario». Cada vez que lo pides, la ropa nueva sigue aumentando, y se une a las opciones la próxima vez que abres la cámara.
 
 Nueve lenguas: japonés, inglés, francés, chino simplificado, chino tradicional, coreano, español, italiano y alemán. La primera vez empieza en la lengua de tu dispositivo; Ajustes muestra la lengua y la versión, y la lengua se puede cambiar allí en cualquier momento.
 
