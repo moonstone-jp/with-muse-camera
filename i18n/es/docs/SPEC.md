@@ -29,6 +29,7 @@ La figura cumple la forma terminada de `ACRYLIC-STAND.md`. Los cinco puntos son 
 - Elegir una foto la convierte en fondo, con su orientación corregida.
 - Una foto compone fondo y figura según el recorte de la pantalla y muestra una pantalla de resultado que se puede guardar; también dice que mantener pulsado guarda.
 - El vídeo es sin sonido, hasta un minuto. Mientras graba se muestran una marca roja y el tiempo transcurrido y la figura se puede mover. Cambiar de cámara y elegir una foto no están disponibles mientras graba, y la pantalla lo dice. Donde el vídeo no está disponible, la pantalla lo dice y las fotos siguen funcionando.
+- Guardar sigue al entorno. Donde la descarga funciona, «Guardar» guarda directamente. Donde no se aceptan las descargas provocadas por un programa (iPhone, iPad y similares), la foto o el vídeo tomado permanece en la pantalla de resultado, y al pulsar «Guardar» se abre la pantalla de compartir, donde «Guardar imagen» o «Guardar vídeo» lo guarda. La guía hacia la pantalla de compartir existe en las nueve lenguas. Una forma que termina sin poder guardar no es la forma completa.
 - Cuando la cámara no se puede usar, no se concede el permiso o no se encuentra cámara, cada caso recibe su propia línea comprensible con guía hacia «Elegir una foto».
 
 ## Vincular un armario
