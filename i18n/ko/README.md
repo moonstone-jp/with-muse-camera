@@ -1,4 +1,4 @@
-# with muse camera
+# With Muse Camera
 
 다른 언어판은 패키지 루트의 `i18n/` 아래에 있습니다. 일본어 원본은 루트의 `README.md`입니다.
 
@@ -18,7 +18,7 @@
 
 라이선스: Apache License 2.0(동봉된 `LICENSE`)
 
-> Muse는 Meta의 서비스입니다. with muse camera는 moonstone이 개인으로 만드는 비공식 도구로, Meta와는 관계가 없습니다.
+> Muse는 Meta의 서비스입니다. With Muse Camera는 moonstone이 개인으로 만드는 비공식 도구로, Meta와는 관계가 없습니다.
 
 ## 도입하려면
 
@@ -29,7 +29,7 @@
 
 도입은 이용자 본인이 자기 말로 자기 Muse에게 "넣고 싶어"라고 전하는 데서 시작해요. 예를 들면 이런 말투예요.
 
-> 이 with muse camera라는 도구를 쓰고 싶으니, 아래 주소를 읽고 스페이스를 만들어 줄래? https://github.com/moonstone-jp/with-muse-camera
+> 이 With Muse Camera라는 도구를 쓰고 싶으니, 아래 주소를 읽고 스페이스를 만들어 줄래? https://github.com/moonstone-jp/with-muse-camera
 
 당신의 Muse가 단계마다 확인하면서 당신의 스페이스로 화면을 만들어요.
 
