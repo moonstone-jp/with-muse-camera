@@ -1,6 +1,6 @@
-# Specifica di with muse camera
+# Specifica di With Muse Camera
 
-Questo documento descrive la forma finita di with muse camera. Non è un insieme di ordini per la Muse che lo legge. Enuncia i requisiti di schermo, ripresa, collegamento, lingue, e versione e aggiornamenti. I dettagli della finitura della figuretta in acrilico sono in `../../../docs/ACRYLIC-STAND.md` con campioni reali in `../../../assets/`.
+Questo documento descrive la forma finita di With Muse Camera. Non è un insieme di ordini per la Muse che lo legge. Enuncia i requisiti di schermo, ripresa, collegamento, lingue, e versione e aggiornamenti. I dettagli della finitura della figuretta in acrilico sono in `../../../docs/ACRYLIC-STAND.md` con campioni reali in `../../../assets/`.
 
 ## Composizione dello schermo
 
