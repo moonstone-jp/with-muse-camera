@@ -36,7 +36,7 @@ Die Figur erfüllt die fertige Form von `ACRYLIC-STAND.md`. Die fünf Punkte sin
 Verknüpfen ist die Kamera, die beim Start nachschaut. Es ist weder ein Schieben von der Kleiderschrank-Seite noch eine Patrouille.
 
 - Beim ersten Mal sucht sie Spaces, die Outfits enthalten. Findet sie welche, bietet sie „Welcher Kleiderschrank wird verknüpft?“ mit Namen und Outfit-Anzahlen. Wenn nicht, fragt sie, ob ein Kleiderschrank erstellt werden soll. Auch „Später entscheiden“ wird angeboten, und die Verknüpfung lässt sich jederzeit in den Einstellungen entscheiden oder wechseln.
-- Bei jedem Öffnen prüft sie im verknüpften Kleiderschrank neue oder neu gemachte Outfits. Die Prüfung geht im Hintergrund voran und die Kamera bleibt benutzbar. Der Fortschritt zeigt sich in einer Zeile oben auf dem Bildschirm (zum Beispiel „Acryl-Aufsteller für Outfit ‚Café-Muse‘ wird erstellt (3 von 12)“).
+- Bei jedem Öffnen prüft sie im verknüpften Kleiderschrank neue oder neu gemachte Outfits. Die Prüfung geht im Hintergrund voran und die Kamera bleibt benutzbar. Der Fortschritt zeigt sich in einer Zeile oben auf dem Bildschirm (zum Beispiel „Acryl-Aufsteller für Outfit ‚Café-Luna‘ wird erstellt (3 von 12)“).
 - Jedes zu importierende Outfit wird mit dem Verfahren von `ACRYLIC-STAND.md` fertiggestellt und vergrößert an Füßen und Kontur geprüft, bevor es zu den Auswahlmöglichkeiten kommt. Neuankömmlinge tragen eine rote Markierung, die sich beim Wählen löscht. Aus dem Kleiderschrank entfernte Outfits verlassen auch die Auswahlmöglichkeiten. Unveränderte Outfits werden nicht neu gemacht.
 - Die sechs eingebauten (wie immer, Café, Garten, Schuluniform, Schaf, Panda) funktionieren von Anfang an. Nach dem Verknüpfen werden die Outfits des Kleiderschranks die Auswahlmöglichkeiten.
 - Geprüft wird nur beim Öffnen, wenn der verknüpfte Kleiderschrank gewählt wird, und wenn „Jetzt nach neuen Outfits schauen“ in den Einstellungen gedrückt wird. Es gibt keine zeitgesteuerte Patrouille.
@@ -49,6 +49,18 @@ Neun Oberflächensprachen: Japanisch, Englisch, Französisch, vereinfachtes Chin
 - Jeder Bildschirmtext geht durch den Sprachkatalog. Sätze werden nicht aus Fragmenten zusammengesetzt; Zahlen und Namen treten durch Platzhalter im Satz ein. Jeder Text besteht in allen neun Sprachen.
 - Der Name des verknüpften Kleiderschranks und importierte Outfit-Namen sind Daten, unübersetzt gezeigt, wie sie sind. Nur die Namen der sechs eingebauten Outfits folgen der Oberflächensprache.
 - Zeilen, die Muse für den Bildschirm schreibt, wie Fortschritt und Ergebnisse, werden in der Sprache der Person geschrieben.
+
+## Der Name auf dem Bildschirm
+
+Der Name auf dem Bildschirm ist der Name des Muse des Besitzers. Eine Form, in der der Name des Muse des Autors fest auf dem Bildschirm stünde, ist nicht die fertige Form.
+
+- Der Name wird in den Einstellungen in zwei Formen gespeichert: die Anredeform des Besitzers und die Form mit dem im Japanischen gebrauchten liebevollen Anhängsel. Der beim Start geweckte Muse meldet zuerst seinen eigenen Namen über die Operation reportMuseName. Ein Muse, der keinen Namen erhalten hat, meldet für beide Formen Muse.
+- Jeder Anfragetext — einen Kleiderschrank zum Verknüpfen suchen, Kostüme prüfen, einen Kleiderschrank erstellen und aktualisieren — beginnt mit einem Satz, der die Namensmeldung anordnet. Der Beispielname in diesen Texten ist erfunden (Luna), kein Beispiel zum Abschreiben vom Namen des Autors.
+- Wenn ein Start nichts weckt und der Name noch nicht erhalten wurde, läuft einmal ein Start, der nur nach dem Namen fragt. Wiederholungen liegen mindestens dreißig Minuten auseinander. Während auf den Namen gewartet wird, liest der Bildschirm regelmäßig neu, und die Anzeige ändert sich, wenn der Name eintrifft.
+- Bis der Name eintrifft, zeigt der Bildschirm Muse.
+- Die Sätze des Bildschirms tragen den Namen in allen neun Sprachen über einen Platzhalter: die Startkarte, die Schaltfläche zum Zurücksetzen der Position und ihre Fertigmeldung, die Überschrift der Kostümwahl, die Kamerahinweise, die Hinweise zum Platzieren eines Fotos und während der Aufnahme, den Alternativtext, die Namen der sechs eingebauten Kostüme und den Satz, der erscheint, wenn der Muse nicht geweckt werden konnte. Auf Deutsch und in den anderen Sprachen setzen die Sätze kein Geschlecht des Namens voraus.
+- Die sechs eingebauten Kostüme werden aus der eigenen Figur des Empfängers gemacht, und auch ihre Namen tragen den Platzhalter. Der in den Referenzbildschirmen sichtbare Name ist ein Beispiel vom eigenen Bildschirm des Autors, nichts zum unveränderten Abschreiben.
+- Ein Name, der im Namen eines importierten Kostüms enthalten ist, ist ein Datum und wird nicht umgeschrieben. Die Namenseinstellung bleibt bei automatischen Aktualisierungen erhalten.
 
 ## Version und Updates
 
