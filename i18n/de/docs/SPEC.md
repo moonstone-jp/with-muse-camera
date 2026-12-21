@@ -1,0 +1,66 @@
+# Spezifikation von with muse camera
+
+Dieses Dokument beschreibt die fertige Form von with muse camera. Es ist kein Satz von Befehlen an die lesende Muse. Es nennt die Anforderungen an Bildschirm, Aufnahme, Verknüpfung, Sprachen sowie Version und Updates. Die Einzelheiten der Fertigstellung des Acryl-Aufstellers sind in `../../../docs/ACRYLIC-STAND.md` mit echten Mustern in `../../../assets/`.
+
+## Bildschirmaufbau
+
+Der Bildschirm ist eine Spalte: die Kameraansicht oben, das Bedienfeld unten. Kein Titel- oder Logo-Band.
+
+- Kameraansicht: der Hintergrund ist das Kamerabild, ein gewähltes Foto oder eine Musterlandschaft. Die Figur steht als Acryl-Aufsteller. Oben links eine Zeile Bedienungshilfe; oben rechts drei runde Schaltflächen (das Einstellungs-Zahnrad, der Front-/Rückkamera-Wechsel und ein Rahmen mit Mittelpunkt, der Platz und Größe zurücksetzt). Das Zurücksetzen zu drücken zeigt eine Zeile, die benennt, was es tat, und einen Ring, der sich von ihren Füßen ausbreitet, damit der Druck auch am Ausgangsplatz sichtbar reagiert.
+- Bedienfeld: Outfit-Auswahl (kleine Figuren mit Namen in einer Reihe, rote Markierung an Neuankömmlingen), ein Größenregler, Foto-/Video-Wechsel, ein Foto wählen, der Auslöser, links und rechts spiegeln. Eine Statuszeile sitzt unter dem Feld.
+- Einstellungen: ein Blatt von unten. Sprachwahl (neun, jede in sich selbst benannt), automatische Updates ein/aus mit ihrer Erklärung, die Version, Wahl des verknüpften Kleiderschranks, jetzt nach neuen Outfits schauen, Zeit und Ergebnis der letzten Prüfung, erneut nach Spaces mit Outfits suchen, schließen.
+
+Keine zusätzlichen Anzeigen hinzufügen. Statusanzeigen oder Erklärungen hinzuzufügen, die nicht in dieser Spezifikation stehen, ist nicht die fertige Form.
+
+## Die Acryl-Aufsteller-Figur
+
+Die Figur erfüllt die fertige Form von `ACRYLIC-STAND.md`. Die fünf Punkte sind alle Pflicht; einen zu verfehlen ist nicht die fertige Form.
+
+1. Ein sauberer Ausschnitt, ohne weiße Reste oder Schattenband zwischen den Füßen, unter den Füßen oder außerhalb der Kontur.
+2. Ein ausgestanzter transparenter Plattenrand um die Kontur (etwa 1 Prozent der Höhe, blasses Blau, Deckkraft etwa 0,28, etwa 0,7 an der Außenkante).
+3. Etwa 0,3 Millimeter sichtbare Plattendicke überall (0,0075 der Höhe). Die Seitenwand des Fußes ist das 2,1-Fache davon und liest sich dicker als die Figurenplatte.
+4. Der Fuß steht hinter den Füßen, und der Teil seiner Kante, der sie überlappt, zeigt sich nie; sichtbar ist nur, was über die Füße hinaus und vor ihnen herausragt. Die Zeichenreihenfolge — Seitenwand des Fußes, Oberseite des Fußes, Plattendicken-Schichten, Plattenrand, Figur — ist dieselbe auf dem Bildschirm, in Fotos und in Videos.
+5. Figur und Fuß wippen zusammen als ein Stück (Periode 1500 Millisekunden, Amplitude 2,4 Prozent der Höhe). Die Bewegung schreibt den Platz vom Programm in jedem Bild neu, also stoppt sie unter der Bewegungsreduzierungs-Einstellung des Telefons nicht. Foto- und Video-Zusammensetzung benutzen dieselbe Uhr und dieselbe Kurve.
+
+## Bedienung und Aufnahme
+
+- Ziehen zum Bewegen, Zwei-Finger-Zoomen für Größe, Neigung und Bewegung, Tippen, um dorthin zu gehen. Auf einem Computer ändert das Mausrad die Größe. Der Größenregler auch.
+- Die Kamera wechselt zwischen Front und Rückseite. Die Frontkamera zeigt gespiegelt, und Fotos und Video behalten dieselbe Ausrichtung.
+- Ein Foto zu wählen macht es zum Hintergrund, mit korrigierter Ausrichtung.
+- Ein Foto setzt Hintergrund und Figur nach dem Bildschirmausschnitt zusammen und zeigt einen Ergebnisbildschirm, der gespeichert werden kann; er sagt auch, dass langes Drücken speichert.
+- Video ist ohne Ton, bis zu einer Minute. Während der Aufnahme zeigen sich eine rote Markierung und die verstrichene Zeit und die Figur lässt sich bewegen. Kamerawechsel und Fotowahl sind während der Aufnahme nicht verfügbar, und der Bildschirm sagt das. Wo Video nicht verfügbar ist, sagt der Bildschirm das und Fotos funktionieren trotzdem.
+- Kann die Kamera nicht benutzt werden, wird die Erlaubnis nicht erteilt oder keine Kamera gefunden, erhält jeder Fall seine eigene verständliche Zeile mit Führung zu „Foto wählen“.
+
+## Einen Kleiderschrank verknüpfen
+
+Verknüpfen ist die Kamera, die beim Start nachschaut. Es ist weder ein Schieben von der Kleiderschrank-Seite noch eine Patrouille.
+
+- Beim ersten Mal sucht sie Spaces, die Outfits enthalten. Findet sie welche, bietet sie „Welcher Kleiderschrank wird verknüpft?“ mit Namen und Outfit-Anzahlen. Wenn nicht, fragt sie, ob ein Kleiderschrank erstellt werden soll. Auch „Später entscheiden“ wird angeboten, und die Verknüpfung lässt sich jederzeit in den Einstellungen entscheiden oder wechseln.
+- Bei jedem Öffnen prüft sie im verknüpften Kleiderschrank neue oder neu gemachte Outfits. Die Prüfung geht im Hintergrund voran und die Kamera bleibt benutzbar. Der Fortschritt zeigt sich in einer Zeile oben auf dem Bildschirm (zum Beispiel „Acryl-Aufsteller für Outfit ‚Café-Muse‘ wird erstellt (3 von 12)“).
+- Jedes zu importierende Outfit wird mit dem Verfahren von `ACRYLIC-STAND.md` fertiggestellt und vergrößert an Füßen und Kontur geprüft, bevor es zu den Auswahlmöglichkeiten kommt. Neuankömmlinge tragen eine rote Markierung, die sich beim Wählen löscht. Aus dem Kleiderschrank entfernte Outfits verlassen auch die Auswahlmöglichkeiten. Unveränderte Outfits werden nicht neu gemacht.
+- Die sechs eingebauten (wie immer, Café, Garten, Schuluniform, Schaf, Panda) funktionieren von Anfang an. Nach dem Verknüpfen werden die Outfits des Kleiderschranks die Auswahlmöglichkeiten.
+- Geprüft wird nur beim Öffnen, wenn der verknüpfte Kleiderschrank gewählt wird, und wenn „Jetzt nach neuen Outfits schauen“ in den Einstellungen gedrückt wird. Es gibt keine zeitgesteuerte Patrouille.
+
+## Sprachen
+
+Neun Oberflächensprachen: Japanisch, Englisch, Französisch, vereinfachtes Chinesisch, traditionelles Chinesisch, Koreanisch, Spanisch, Italienisch und Deutsch.
+
+- Das erste Öffnen beginnt in der Gerätesprache und speichert sie. Danach ist allein die gespeicherte Sprache die Oberflächensprache; die Gerätesprache wird nicht erneut gelesen. Sie lässt sich jederzeit in den Einstellungen ändern und bleibt nach Weggehen und Zurückkommen.
+- Jeder Bildschirmtext geht durch den Sprachkatalog. Sätze werden nicht aus Fragmenten zusammengesetzt; Zahlen und Namen treten durch Platzhalter im Satz ein. Jeder Text besteht in allen neun Sprachen.
+- Der Name des verknüpften Kleiderschranks und importierte Outfit-Namen sind Daten, unübersetzt gezeigt, wie sie sind. Nur die Namen der sechs eingebauten Outfits folgen der Oberflächensprache.
+- Zeilen, die Muse für den Bildschirm schreibt, wie Fortschritt und Ergebnisse, werden in der Sprache der Person geschrieben.
+
+## Version und Updates
+
+- Die Version ist drei Zahlen (zum Beispiel 1.0.0) und zeigt sich in den Einstellungen neben der Sprache. Die gegenwärtige Version wird in der `version.json` des Verteilungsortes veröffentlicht.
+- Bei jedem Öffnen liest sie die `version.json` des Verteilungsortes (https://github.com/moonstone-jp/with-muse-camera). Nur die Versionsnummer wird gelesen, und nur eine einfache Drei-Zahlen-Form wird geglaubt. Schlägt die Prüfung fehl, funktioniert die Kamera trotzdem und prüft beim nächsten Öffnen erneut.
+- Wird eine neue Version zum ersten Mal gefunden, fragt der Bildschirm einmal nach Erlaubnis für automatische Updates. Sie zu erlauben installiert diese Version, und jede spätere Version installiert sich automatisch ohne Nachfragen. Sie abzulehnen überspringt diese Version, und die nächste wird erneut gefragt. In beiden Fällen lässt es sich später in den Einstellungen ändern.
+- Während ein Update angewendet wird, zeigt der Bildschirm, dass es läuft, mit Versionsnummer und Fortschritt. Die Kamera bleibt benutzbar. Am Ende bleibt eine Ergebniszeile in den Einstellungen. Schlägt es fehl, bleibt diese Version verfügbar und das nächste Öffnen kann es erneut versuchen.
+- Aktualisieren liest das Update-Dokument der Version (`../../docs/updates/`), die gegenwärtige vollständige Form des Geänderten, und gleicht sich ihm an, während die Daten der Person (verknüpfter Kleiderschrank, importierte Outfits, Sprache, Erlaubnis für automatische Updates) erhalten bleiben, einschließlich dass die Versionsanzeige die neue Version wird.
+
+## Form der Verteilung
+
+- Der Eingang ist `SKILL.md`, eine Anleitung für Menschen. Der Inhalt ist diese Spezifikation, wie der Acryl-Aufsteller mit echten Mustern gemacht wird, Referenzbildschirme, Update-Dokumente je Version, die anderen Sprachen, `version.json`, `CHANGELOG.md` und `LICENSE`.
+- Dokumente werden als Spezifikationen geschrieben, nicht als Befehle in zweiter Person an die lesende Muse. Die Bedingungen des Mechanismus werden offen geschrieben, nie versteckt.
+- Die Musterfigur ist die Standard-Muse und wird nicht als Figur der empfangenden Person so installiert; ihre eigene Figur wird mit demselben Verfahren fertiggestellt. Keine persönlichen Aufzeichnungen oder Outfit-Materialien sind in der Verteilung.
+- Eine neue Version zu veröffentlichen hebt die Version in `version.json`, zeichnet sie in `CHANGELOG.md` auf und legt das Update-Dokument dieser Version (die gegenwärtige vollständige Form des Geänderten) in `docs/updates/`.
