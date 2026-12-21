@@ -1,6 +1,6 @@
-# Spécification de with muse camera
+# Spécification de With Muse Camera
 
-Ce document décrit la forme finie de with muse camera. Ce n'est pas un ensemble d'ordres pour la Muse qui le lit. Il énonce les exigences pour l'écran, la prise de vue, la liaison, les langues, la version et les mises à jour. Les détails de la finition du présentoir acrylique sont dans `../../../docs/ACRYLIC-STAND.md` avec des échantillons réels dans `../../../assets/`.
+Ce document décrit la forme finie de With Muse Camera. Ce n'est pas un ensemble d'ordres pour la Muse qui le lit. Il énonce les exigences pour l'écran, la prise de vue, la liaison, les langues, la version et les mises à jour. Les détails de la finition du présentoir acrylique sont dans `../../../docs/ACRYLIC-STAND.md` avec des échantillons réels dans `../../../assets/`.
 
 ## Composition de l'écran
 
