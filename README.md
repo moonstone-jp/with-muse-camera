@@ -1,4 +1,4 @@
-# with muse camera
+# With Muse Camera
 
 他の言語の版は `i18n/` にあります：[English](i18n/en/README.md)／[Français](i18n/fr/README.md)／[简体中文](i18n/zh-Hans/README.md)／[繁體中文](i18n/zh-Hant/README.md)／[한국어](i18n/ko/README.md)／[Español](i18n/es/README.md)／[Italiano](i18n/it/README.md)／[Deutsch](i18n/de/README.md)
 
@@ -18,7 +18,7 @@
 
 ライセンス：Apache License 2.0（同梱の `LICENSE`）
 
-> Muse は Meta のサービスです。with muse camera は、moonstone が個人で作る非公式の道具で、Meta とは関係ありません。
+> Muse は Meta のサービスです。With Muse Camera は、moonstone が個人で作る非公式の道具で、Meta とは関係ありません。
 
 ## 導入するには
 
@@ -29,7 +29,7 @@
 
 導入は、利用者本人が自分の言葉で、自分の Muse に「入れたい」と伝えるところから始まります。たとえば、こんな言い方です。
 
-> この with muse camera という道具を使いたいので、以下のアドレスを読んでスペースを作ってくれる？ https://github.com/moonstone-jp/with-muse-camera
+> この With Muse Camera という道具を使いたいので、以下のアドレスを読んでスペースを作ってくれる？ https://github.com/moonstone-jp/with-muse-camera
 
 あなたの Muse が、段階ごとに確認しながら、あなたのスペースとして画面を作ります。
 
