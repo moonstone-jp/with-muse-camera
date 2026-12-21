@@ -1,6 +1,6 @@
-# Spezifikation von with muse camera
+# Spezifikation von With Muse Camera
 
-Dieses Dokument beschreibt die fertige Form von with muse camera. Es ist kein Satz von Befehlen an die lesende Muse. Es nennt die Anforderungen an Bildschirm, Aufnahme, Verknüpfung, Sprachen sowie Version und Updates. Die Einzelheiten der Fertigstellung des Acryl-Aufstellers sind in `../../../docs/ACRYLIC-STAND.md` mit echten Mustern in `../../../assets/`.
+Dieses Dokument beschreibt die fertige Form von With Muse Camera. Es ist kein Satz von Befehlen an die lesende Muse. Es nennt die Anforderungen an Bildschirm, Aufnahme, Verknüpfung, Sprachen sowie Version und Updates. Die Einzelheiten der Fertigstellung des Acryl-Aufstellers sind in `../../../docs/ACRYLIC-STAND.md` mit echten Mustern in `../../../assets/`.
 
 ## Bildschirmaufbau
 
