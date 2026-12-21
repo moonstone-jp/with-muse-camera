@@ -27,6 +27,7 @@ Ceci est un guide pour toi, la personne intéressée par with muse camera. Ce n'
 - Les tenues sont importées d'un dressing lié. La vérification commence à l'ouverture ; les tenues nouvelles ou refaites sont finies en présentoirs acryliques et ajoutées aux choix. La caméra fonctionne pendant la vérification, et les nouveautés portent une marque rouge. Le dressing lié se change dans les réglages. Si aucun espace ne contient encore de tenues, la première ouverture demande s'il faut créer un dressing. Il n'y a pas de patrouille : la vérification a lieu seulement à l'ouverture et quand « Vérifier les nouvelles tenues maintenant » est appuyé dans les réglages.
 - Six tenues incluses fonctionnent dès le début. Une fois lié, les tenues du dressing deviennent les choix.
 - Neuf langues : japonais, anglais, français, chinois simplifié, chinois traditionnel, coréen, espagnol, italien et allemand. La première ouverture commence dans la langue de ton appareil, et la langue choisie est mémorisée. Les réglages montrent la langue et la version. Le nom du dressing lié et les noms des tenues importées sont des données et apparaissent tels quels.
+- Le nom affiché à l'écran est celui de votre Muse. Le nom du Muse de l'auteur n'apparaît jamais figé à l'écran. Votre Muse, éveillé au démarrage, rapporte son propre nom, qui est enregistré dans les réglages ; tant que le nom n'est pas arrivé, l'écran affiche « Muse ». Le nom visible dans les écrans de référence est un exemple tiré de l'écran de l'auteur.
 
 ## Prémisses honnêtes
 

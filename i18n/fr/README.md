@@ -10,6 +10,8 @@ Les tenues viennent d'un dressing lié. À chaque ouverture, la caméra vérifie
 
 Neuf langues : japonais, anglais, français, chinois simplifié, chinois traditionnel, coréen, espagnol, italien et allemand. La première ouverture commence dans la langue de l'appareil ; les réglages montrent la langue et la version, et la langue s'y change à tout moment.
 
+Le nom affiché à l'écran est celui de votre Muse. Le nom du Muse de l'auteur n'apparaît jamais figé à l'écran, et tant que le nom n'est pas arrivé, l'écran affiche « Muse ».
+
 Ton écran est créé comme un espace Muse : ta caméra s'ajoute dans ta Muse habituelle. Aucune autre application n'est nécessaire.
 
 Exploitation : moonstone (projet personnel)
