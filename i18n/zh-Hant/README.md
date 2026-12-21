@@ -1,4 +1,4 @@
-# with muse camera
+# With Muse Camera
 
 其他語言版本在包根目錄的 `i18n/` 下；日語原文是根目錄的 `README.md`。
 
@@ -18,7 +18,7 @@
 
 授權：Apache License 2.0（附帶的 `LICENSE`）
 
-> Muse 是 Meta 的服務。with muse camera 是 moonstone 個人製作的非官方工具，與 Meta 無關。
+> Muse 是 Meta 的服務。With Muse Camera 是 moonstone 個人製作的非官方工具，與 Meta 無關。
 
 ## 匯入方法
 
@@ -29,7 +29,7 @@
 
 匯入從你用自己的話對自己的 Muse 說想要開始。例如：
 
-> 我想用這個叫 with muse camera 的工具，你能讀下面的地址幫我做一個空間嗎？https://github.com/moonstone-jp/with-muse-camera
+> 我想用這個叫 With Muse Camera 的工具，你能讀下面的地址幫我做一個空間嗎？https://github.com/moonstone-jp/with-muse-camera
 
 你的 Muse 會一邊在每個階段向你確認，一邊把畫面做成你的空間。
 
