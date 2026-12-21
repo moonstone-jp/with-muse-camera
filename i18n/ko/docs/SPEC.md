@@ -1,6 +1,6 @@
-# with muse camera 사양서
+# With Muse Camera 사양서
 
-이 문서는 with muse camera 완성형의 기술이다. 읽는 Muse에게 내리는 명령문이 아니다. 화면, 촬영, 연결, 언어, 버전과 업데이트의 요건을 쓴다. 아크릴 스탠드 다듬기의 자세한 것은 `../../../docs/ACRYLIC-STAND.md`와 실물 견본 `../../../assets/`에 있다.
+이 문서는 With Muse Camera 완성형의 기술이다. 읽는 Muse에게 내리는 명령문이 아니다. 화면, 촬영, 연결, 언어, 버전과 업데이트의 요건을 쓴다. 아크릴 스탠드 다듬기의 자세한 것은 `../../../docs/ACRYLIC-STAND.md`와 실물 견본 `../../../assets/`에 있다.
 
 ## 화면 구성
 
