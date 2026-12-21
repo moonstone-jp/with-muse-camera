@@ -6,6 +6,8 @@ Die anderen Sprachen liegen unter `i18n/` in der Paketwurzel; das japanische Ori
 
 Im Kamerabild oder in einem gewählten Foto steht ihre Figur ausgestanzt in einer transparenten Platte, mit einem Standfuß an ihren Füßen. Ziehen, zoomen oder tippen, um sie zu platzieren, dann ein Foto aufnehmen oder ein Video ohne Ton aufzeichnen. Die Platte zeigt etwa 0,3 Millimeter Dicke, der Fuß steht hinter ihren Füßen, damit seine Kante nie über ihre Stiefel läuft, und das Ganze wippt sanft als ein Stück.
 
+Die Vergrößerung wird passend zum Gerät gezeigt: ein dünner Regler, wo die Zoomfähigkeit übergeben wird, und Weitwinkel-/Standard-Wechsel mit digitaler Vergrößerung, wo es mehrere Rückkameras gibt. Vergrößerungen, die nicht benutzt werden können, werden nicht gezeigt. Querformat wird von Hand mit einer Schaltfläche gewechselt, weil es in manchen Umgebungen nicht automatisch erkannt werden kann. Der ganze Bildschirm dreht sich; das Kamerabild nicht.
+
 Outfits kommen aus einem verknüpften Kleiderschrank-Space. Bei jedem Öffnen prüft die Kamera neue Outfits und übernimmt sie, als Acryl-Aufsteller fertiggestellt, während die Kamera benutzbar bleibt. Hat noch kein Space Outfits, fragt das erste Öffnen, ob ein Kleiderschrank erstellt werden soll.
 
 Wenn Sie noch nie einen Kleiderschrank erstellt haben, bitten Sie im Chat: „Mach ein neues Outfit und leg es in den Kleiderschrank.“ Jedes Mal, wenn Sie darum bitten, kommt neue Kleidung hinzu, und sie erscheint beim nächsten Öffnen der Kamera in den Auswahlmöglichkeiten.
