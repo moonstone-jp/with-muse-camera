@@ -36,7 +36,7 @@ La figura soddisfa la forma finita di `ACRYLIC-STAND.md`. I cinque punti sono tu
 Collegare è la fotocamera che guarda all'avvio. Non è né un invio dal lato del guardaroba né una pattuglia.
 
 - La prima volta cerca spazi che contengano abiti. Se li trova, offre «Quale guardaroba colleghiamo?» con nomi e quantità di abiti. Se no, chiede se creare un guardaroba. Anche «Decido dopo» viene offerto, e il collegamento si può decidere o cambiare in qualsiasi momento nelle impostazioni.
-- A ogni apertura controlla nel guardaroba collegato se ci sono abiti nuovi o rifatti. Il controllo avanza in sottofondo e la fotocamera resta utilizzabile. L'avanzamento si mostra in una riga in alto sullo schermo (per esempio «Creazione della figuretta in acrilico dell'abito "Muse da caffè" (3 di 12)»).
+- A ogni apertura controlla nel guardaroba collegato se ci sono abiti nuovi o rifatti. Il controllo avanza in sottofondo e la fotocamera resta utilizzabile. L'avanzamento si mostra in una riga in alto sullo schermo (per esempio «Creazione della figuretta in acrilico dell'abito "Luna da caffè" (3 di 12)»).
 - Ogni abito da importare viene finito con il processo di `ACRYLIC-STAND.md` e controllato ingrandito ai piedi e al contorno prima di unirsi alle scelte. Le novità portano un segno rosso che si cancella quando vengono scelte. Gli abiti rimossi dal guardaroba lasciano anche le scelte. Gli abiti invariati non vengono rifatti.
 - I sei inclusi (di sempre, caffè, giardino, uniforme scolastica, pecorella, panda) funzionano dall'inizio. Una volta collegato, gli abiti del guardaroba diventano le scelte.
 - Il controllo avviene solo all'apertura, quando il guardaroba collegato viene scelto, e quando si preme «Controlla ora i nuovi abiti» nelle impostazioni. Non c'è pattuglia temporizzata.
@@ -49,6 +49,18 @@ Nove lingue di interfaccia: giapponese, inglese, francese, cinese semplificato, 
 - Ogni testo di schermo passa per il catalogo delle lingue. Le frasi non si assemblano da frammenti; numeri e nomi entrano tramite segnaposto dentro la frase. Ogni testo esiste in tutte e nove le lingue.
 - Il nome del guardaroba collegato e i nomi degli abiti importati sono dati, mostrati non tradotti così come sono. Solo i nomi dei sei abiti inclusi seguono la lingua dell'interfaccia.
 - Le righe che Muse scrive per lo schermo, come avanzamento e risultati, si scrivono nella lingua della persona.
+
+## Il nome sullo schermo
+
+Il nome sullo schermo è il nome del Muse del proprietario. Una forma in cui il nome del Muse dell'autore restasse fisso sullo schermo non è la forma compiuta.
+
+- Il nome è conservato nelle impostazioni in due forme: la forma di appello del proprietario e la forma con il suffisso affettuoso usato in giapponese. Il Muse svegliato all'avvio riferisce prima il proprio nome con l'operazione reportMuseName. Un Muse che non ha ricevuto un nome riferisce Muse per entrambe le forme.
+- Ogni testo di richiesta — cercare un guardaroba da collegare, controllare i costumi, creare un guardaroba e aggiornare — comincia con una frase che ordina di riferire il nome. Il nome di esempio in quei testi è inventato (Luna), non un esempio da copiare dal nome dell'autore.
+- Quando un avvio non sveglia nulla e il nome non è ancora stato ottenuto, viene eseguito una volta un avvio che chiede solo il nome. I nuovi tentativi distano almeno trenta minuti. Mentre si attende il nome, lo schermo rilegge periodicamente, e la presentazione cambia quando il nome arriva.
+- Finché il nome non arriva, lo schermo mostra Muse.
+- Le frasi dello schermo portano il nome tramite un segnaposto in tutte e nove le lingue: la scheda di avvio, il pulsante per tornare alla posizione e il suo messaggio di completamento, il titolo della scelta dei costumi, le indicazioni della fotocamera, le indicazioni di collocazione della foto e di registrazione, il testo alternativo, i nomi dei sei costumi integrati e il messaggio mostrato quando non è stato possibile svegliare il Muse. In italiano e nelle altre lingue, le frasi non presuppongono il genere del nome.
+- I sei costumi integrati sono fatti dalla figura del destinatario, e anche i loro nomi portano il segnaposto. Il nome visibile nelle schermate di riferimento è un esempio tratto dallo schermo dell'autore, non qualcosa da copiare così com'è.
+- Un nome contenuto nel nome di un costume importato è un dato e non viene riscritto. L'impostazione del nome si conserva negli aggiornamenti automatici.
 
 ## Versione e aggiornamenti
 
