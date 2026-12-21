@@ -6,6 +6,8 @@ Les autres langues sont sous `i18n/` à la racine du paquet ; l'original japonai
 
 Dans l'image de la caméra ou une photo choisie, sa silhouette se tient découpée dans une plaque transparente, avec un socle à ses pieds. Glisse, pince ou touche pour la placer, puis prends une photo ou enregistre une vidéo sans le son. La plaque montre environ 0,3 millimètre d'épaisseur, le socle est derrière ses pieds pour que son bord ne traverse jamais ses bottes, et l'ensemble se balance doucement d'une seule pièce.
 
+Le grossissement est affiché selon l'appareil : un fin curseur là où la capacité de zoom est transmise, et le basculement grand-angle/standard avec grossissement numérique là où il y a plusieurs caméras arrière. Les grossissements inutilisables ne sont pas affichés. Le paysage se bascule à la main par un bouton, car dans certains environnements il ne peut pas être détecté automatiquement. Tout l'écran tourne ; l'image de la caméra ne tourne pas.
+
 Les tenues viennent d'un dressing lié. À chaque ouverture, la caméra vérifie les nouvelles tenues et les importe, finies en présentoirs acryliques, pendant que la caméra reste utilisable. Si aucun espace ne contient encore de tenues, la première ouverture demande s'il faut créer un dressing.
 
 Si vous n’avez jamais créé de garde-robe, demandez dans la discussion : « Fais une nouvelle tenue et mets-la dans la garde-robe. » À chaque demande, de nouveaux vêtements s’ajoutent, et ils rejoignent les choix à la prochaine ouverture de l’appareil photo.
