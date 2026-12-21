@@ -8,7 +8,7 @@ In the camera feed or a photo you chose, her figure stands die-cut in a transpar
 
 Outfits come from a linked closet space. Each time the camera opens it checks for new outfits and brings any in, finished as acrylic stands, while the camera stays usable. If no space holds outfits yet, the first run asks whether to make a closet.
 
-If you have never made a closet before, ask in the chat: “Make a new outfit and put it in the closet.” Each time you ask, new clothes keep being added, and they join the choices the next time you open the camera. When you create a closet for the first time, and whenever you make a new outfit, make the outfit image with a transparent background. With the background transparent, the figure can be cut out cleanly along its outline and finished as an acrylic stand.
+If you have never made a closet before, ask in the chat: “Make a new outfit and put it in the closet.” Each time you ask, new clothes keep being added, and they join the choices the next time you open the camera.
 
 Nine languages: Japanese, English, French, Simplified Chinese, Traditional Chinese, Korean, Spanish, Italian and German. The first run starts in your device's language; Settings shows the language and the version, and the language can be changed there any time.
 
