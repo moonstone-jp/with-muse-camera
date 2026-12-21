@@ -29,6 +29,7 @@ La silhouette satisfait la forme finie de `ACRYLIC-STAND.md`. Les cinq points so
 - Choisir une photo en fait le fond, avec son orientation corrigée.
 - Une photo compose le fond et la silhouette selon le recadrage de l'écran et montre un écran de résultat enregistrable ; il dit aussi que l'appui long enregistre.
 - La vidéo est sans le son, jusqu'à une minute. Pendant l'enregistrement, une marque rouge et le temps écoulé s'affichent et la silhouette peut bouger. Le basculement de caméra et le choix d'une photo sont indisponibles pendant l'enregistrement, et l'écran le dit. Là où la vidéo est indisponible, l'écran le dit et les photos fonctionnent toujours.
+- L'enregistrement suit l'environnement. Là où le téléchargement fonctionne, « Enregistrer » enregistre directement. Là où les téléchargements déclenchés par un programme ne sont pas acceptés (iPhone, iPad et semblables), la photo ou la vidéo prise reste sur l'écran de résultat, et appuyer sur « Enregistrer » ouvre l'écran de partage, où « Enregistrer l'image » ou « Enregistrer la vidéo » l'enregistre. Le guidage vers l'écran de partage existe dans les neuf langues. Une forme qui se termine sans pouvoir enregistrer n'est pas la forme achevée.
 - Quand la caméra ne peut pas être utilisée, l'autorisation n'est pas accordée ou aucune caméra n'est trouvée, chaque cas reçoit sa propre ligne compréhensible avec un guidage vers « Choisir une photo ».
 
 ## Liaison d'un dressing
