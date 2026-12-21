@@ -36,7 +36,7 @@ The figure meets the finished form in `ACRYLIC-STAND.md`. The five points are al
 Linking is the camera looking at startup. It is neither pushed from the closet side nor a patrol.
 
 - On the first run it looks for spaces that hold outfits. If found, it offers "Which closet shall we link?" with names and outfit counts. If none, it asks whether to make a closet. "Decide later" is also offered, and linking can be decided or switched any time in Settings.
-- Each time the camera opens, it checks the linked closet for new or remade outfits. The check runs in the background and the camera stays usable. Progress shows as one line at the top of the screen (for example, "Making the acrylic stand for outfit 'Café Muse' (3 of 12)").
+- Each time the camera opens, it checks the linked closet for new or remade outfits. The check runs in the background and the camera stays usable. Progress shows as one line at the top of the screen (for example, "Making the acrylic stand for outfit 'Café Luna' (3 of 12)").
 - Each outfit to import is finished by the `ACRYLIC-STAND.md` process and checked magnified at the feet and contour before joining the choices. New arrivals carry a red mark that clears when selected. Outfits removed from the closet leave the choices too. Unchanged outfits are not remade.
 - The six built-ins (usual, café, garden, school uniform, sheep, panda) work from the start. Once linked, the closet's outfits become the choices.
 - Checking happens only when the camera opens, when the linked closet is chosen, and when "Check for new outfits now" is pressed in Settings. There is no timed patrol.
@@ -49,6 +49,18 @@ Nine interface languages: Japanese, English, French, Simplified Chinese, Traditi
 - Every screen string goes through the language catalog. Sentences are not assembled from fragments; numbers and names enter through placeholders inside the sentence. Every string exists in all nine languages.
 - The linked closet's name and imported outfit names are data, shown untranslated as they are. Only the six built-in outfit names follow the interface language.
 - Lines Muse writes for the screen, such as progress and results, are written in the user's language.
+
+## The name on screen
+
+The name on screen is the owner's Muse's name. A form in which the author's Muse's name is fixed on screen is not the finished form.
+
+- The name is stored in settings in two forms: the owner's form of address and the form with the affectionate suffix used in Japanese. The Muse woken at startup first reports its own name through the reportMuseName operation. A Muse that has not been given a name reports Muse for both forms.
+- Every request text — looking for a closet to link, checking outfits, creating a closet, and updating — begins with a sentence directing the name report. The example name in those texts is a fictitious one (Luna), not an example to copy from the author's name.
+- When a startup wakes nothing and the name has not been obtained yet, a startup that asks only for the name runs once. Retries are at least thirty minutes apart. While waiting for the name, the screen re-reads periodically, and the display changes when the name arrives.
+- Until the name arrives, the screen shows Muse.
+- Screen sentences carry the name through a placeholder in all nine languages: the start card, the reset-position button and its completion message, the outfit-choice heading, camera guidance, photo-placement and recording guidance, alternative text, the six built-in outfit names, and the message shown when Muse could not be woken. In English and the other languages, the sentences do not assume the name's gender.
+- The six built-ins are made from the recipient's own figure, and their names carry the placeholder too. The name visible in the reference screens is an example from the author's own screen, not something to copy as-is.
+- A name contained in an imported outfit's name is data and is not rewritten. The name setting is kept through automatic updates.
 
 ## Version and updates
 
