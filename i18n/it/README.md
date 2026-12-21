@@ -6,6 +6,8 @@ Le altre lingue sono sotto `i18n/` alla radice del pacchetto; l'originale giappo
 
 Nell'immagine della fotocamera o in una foto scelta, la sua figura sta fustellata in una lastra trasparente, con una base ai suoi piedi. Trascina, pizzica o tocca per collocarla e scatta una foto o registra un video senza audio. La lastra mostra circa 0,3 millimetri di spessore, la base sta dietro i suoi piedi così che il suo bordo non attraversi mai gli stivali, e l'insieme si dondola dolcemente come un solo pezzo.
 
+L'ingrandimento si mostra secondo l'apparecchio: un cursore sottile dove la capacità di zoom viene consegnata, e passaggio grandangolare/standard con ingrandimento digitale dove ci sono più fotocamere posteriori. Gli ingrandimenti che non si possono usare non si mostrano. L'orizzontale si cambia a mano con un pulsante, perché in alcuni ambienti non può essere rilevato automaticamente. Tutto lo schermo ruota; l'immagine della fotocamera no.
+
 Gli abiti vengono da un guardaroba collegato. A ogni apertura la fotocamera controlla i nuovi abiti e li importa, finiti come figurette in acrilico, mentre la fotocamera resta utilizzabile. Se nessuno spazio contiene ancora abiti, la prima apertura chiede se creare un guardaroba.
 
 Se non hai mai creato un guardaroba, chiedi nella chat: «Fai un nuovo abito e mettilo nel guardaroba». Ogni volta che lo chiedi, i vestiti nuovi continuano ad aumentare, e si uniscono alle scelte alla prossima apertura della fotocamera.
