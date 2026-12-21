@@ -6,6 +6,8 @@ Las demás lenguas están bajo `i18n/` en la raíz del paquete; el original japo
 
 En la imagen de la cámara o en una foto elegida, su figura se sostiene troquelada en una placa transparente, con una base a sus pies. Arrastra, pellizca o toca para colocarla y haz una foto o graba un vídeo sin sonido. La placa muestra unos 0,3 milímetros de grosor, la base está detrás de sus pies para que su borde nunca cruce sus botas, y todo el conjunto se balancea suavemente como una sola pieza.
 
+La ampliación se muestra según el aparato: un deslizador fino donde se entrega la capacidad de zoom, y cambio gran angular/estándar con ampliación digital donde hay varias cámaras traseras. Las ampliaciones que no se pueden usar no se muestran. El apaisado se cambia a mano con un botón, porque en algunos entornos no puede detectarse automáticamente. Toda la pantalla gira; la imagen de la cámara no.
+
 Los trajes vienen de un armario vinculado. Cada vez que abres la cámara comprueba si hay trajes nuevos y los trae, terminados como figuras de acrílico, mientras la cámara sigue usable. Si ningún espacio tiene trajes todavía, la primera vez pregunta si crear un armario.
 
 Si nunca has creado un armario, pide en el chat: «Haz un traje nuevo y ponlo en el armario». Cada vez que lo pides, la ropa nueva sigue aumentando, y se une a las opciones la próxima vez que abres la cámara.
