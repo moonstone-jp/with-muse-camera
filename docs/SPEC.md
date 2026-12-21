@@ -1,6 +1,6 @@
-# with muse camera 仕様書
+# With Muse Camera 仕様書
 
-この文書は、with muse camera の完成形の記述である。読む Muse への命令文ではない。画面、撮影、連携、言葉、版と更新の要件を書く。アクリルスタンドの仕上げ方の詳細は `ACRYLIC-STAND.md` と実物見本 `../assets/` にある。
+この文書は、With Muse Camera の完成形の記述である。読む Muse への命令文ではない。画面、撮影、連携、言葉、版と更新の要件を書く。アクリルスタンドの仕上げ方の詳細は `ACRYLIC-STAND.md` と実物見本 `../assets/` にある。
 
 ## 画面の構成
 
