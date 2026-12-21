@@ -1,0 +1,66 @@
+# with muse camera specification
+
+This document describes the finished form of with muse camera. It is not a set of orders to the Muse reading it. It states the requirements for the screen, capture, linking, languages, and version and updates. The details of finishing the acrylic stand are in `../../../docs/ACRYLIC-STAND.md` with real samples in `../../../assets/`.
+
+## Screen layout
+
+The screen is one column: the camera view above, the control panel below. No title or logo band.
+
+- Camera view: the background is the camera feed, a chosen photo, or a sample landscape. The figure stands as an acrylic stand. Top left, a line of operating guidance; top right, three round buttons (the settings gear, front/back camera switch, and a frame with a centre dot that restores position and size). Pressing restore shows a line naming what it did and a ring spreading from her feet, so the press visibly reacts even at the home position.
+- Control panel: outfit choices (small figures with names in a row, a red mark on new arrivals), a size slider, photo/video switch, choose a photo, the shutter, flip left and right. One status line sits under the panel.
+- Settings: a sheet from below. Language choice (nine, each named in itself), automatic updates on/off with its explanation, the version, linked-closet choice, check for new outfits now, the last check's time and result, look again for outfit-holding spaces, close.
+
+Do not add extra displays. Adding status displays or explanations not written in this specification is not the finished form.
+
+## The acrylic-stand figure
+
+The figure meets the finished form in `ACRYLIC-STAND.md`. The five points are all required; missing any one is not the finished form.
+
+1. A clean cut-out, with no white remains or shadow band between the feet, under the feet, or outside the contour.
+2. A die-cut transparent plate margin around the contour (about 1 percent of the height, pale blue, opacity about 0.28, about 0.7 at the outer edge).
+3. About 0.3 millimetres of visible plate thickness everywhere (0.0075 of the height). The base's side wall is 2.1 times that, reading thicker than the figure plate.
+4. The base sits behind the feet, and the part of its edge overlapping the feet never shows; only what sticks out beyond and in front of the feet is visible. The drawing order — base side wall, base top, plate-thickness layers, plate margin, figure — is the same on screen, in photos and in video.
+5. Figure and base bob together as one piece (period 1500 milliseconds, amplitude 2.4 percent of the height). The motion rewrites the position from the program each frame, so it does not stop under the phone's reduce-motion setting. Photo and video compositing use the same clock and curve.
+
+## Operation and capture
+
+- Drag to move, two-finger pinch for size, tilt and movement, tap to move there. On a computer the mouse wheel changes size. The size slider does too.
+- The camera switches front and back. The front camera shows mirrored, and photos and video keep the same orientation.
+- Choosing a photo makes it the background, with its orientation corrected.
+- A photo composites background and figure to the screen's crop and shows a result screen that can be saved; it also says long-press saves.
+- Video is silent, up to one minute. While recording, a red mark and elapsed time show and the figure can be moved. Camera switching and photo choosing are unavailable while recording, and the screen says so. Where video is unavailable, the screen says so and photo taking still works.
+- When the camera cannot be used, permission is not granted, or no camera is found, each case gets its own understandable line with guidance toward "Choose a photo".
+
+## Linking a closet
+
+Linking is the camera looking at startup. It is neither pushed from the closet side nor a patrol.
+
+- On the first run it looks for spaces that hold outfits. If found, it offers "Which closet shall we link?" with names and outfit counts. If none, it asks whether to make a closet. "Decide later" is also offered, and linking can be decided or switched any time in Settings.
+- Each time the camera opens, it checks the linked closet for new or remade outfits. The check runs in the background and the camera stays usable. Progress shows as one line at the top of the screen (for example, "Making the acrylic stand for outfit 'Café Muse' (3 of 12)").
+- Each outfit to import is finished by the `ACRYLIC-STAND.md` process and checked magnified at the feet and contour before joining the choices. New arrivals carry a red mark that clears when selected. Outfits removed from the closet leave the choices too. Unchanged outfits are not remade.
+- The six built-ins (usual, café, garden, school uniform, sheep, panda) work from the start. Once linked, the closet's outfits become the choices.
+- Checking happens only when the camera opens, when the linked closet is chosen, and when "Check for new outfits now" is pressed in Settings. There is no timed patrol.
+
+## Languages
+
+Nine interface languages: Japanese, English, French, Simplified Chinese, Traditional Chinese, Korean, Spanish, Italian and German.
+
+- The first run starts in the device's language and saves it. After that the saved language alone is the interface language; the device language is not read again. It can be changed any time in Settings and stays after leaving and returning.
+- Every screen string goes through the language catalog. Sentences are not assembled from fragments; numbers and names enter through placeholders inside the sentence. Every string exists in all nine languages.
+- The linked closet's name and imported outfit names are data, shown untranslated as they are. Only the six built-in outfit names follow the interface language.
+- Lines Muse writes for the screen, such as progress and results, are written in the user's language.
+
+## Version and updates
+
+- The version is three numbers (for example 1.0.0) and shows in Settings beside the language. The current version is published in the distribution place's `version.json`.
+- Each time the camera opens, it reads `version.json` at the distribution place (https://github.com/moonstone-jp/with-muse-camera). Only the version number is read, and only a plain three-number form is trusted. If the check fails, the camera still works and checks again at the next opening.
+- When a new version is found for the first time, the screen asks once for automatic-update permission. Allowing it installs that version, and every later version installs automatically without asking. Declining skips that version, and the next version is asked about afresh. Either way it can be changed later in Settings.
+- While an update is being applied, the screen shows that it is updating, with the version number and progress. The camera stays usable. When it finishes, a result line remains in Settings. If it fails, that version stays available and the next opening can retry.
+- Updating reads the per-version update document (`../../docs/updates/`), the current complete form of what changed, and matches it while keeping the user's data (linked closet, imported outfits, language, automatic-update permission), including the version display becoming the new version.
+
+## Form of the distribution
+
+- The entrance is `SKILL.md`, a guide for people. The contents are this specification, how the acrylic stand is made with real samples, reference screens, per-version update documents, the other languages, `version.json`, `CHANGELOG.md` and `LICENSE`.
+- Documents are written as specifications, not as second-person orders to the Muse reading them. The mechanism's conditions are written openly, never hidden.
+- The sample figure is the standard Muse and is not installed as the recipient's figure as-is; the recipient's own figure is finished by the same process. No personal records or outfit materials are in the distribution.
+- Releasing a new version raises the version in `version.json`, records it in `CHANGELOG.md`, and places that version's update document (the current complete form of what changed) in `docs/updates/`.
