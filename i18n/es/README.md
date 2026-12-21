@@ -10,6 +10,8 @@ Los trajes vienen de un armario vinculado. Cada vez que abres la cámara comprue
 
 Nueve lenguas: japonés, inglés, francés, chino simplificado, chino tradicional, coreano, español, italiano y alemán. La primera vez empieza en la lengua de tu dispositivo; Ajustes muestra la lengua y la versión, y la lengua se puede cambiar allí en cualquier momento.
 
+El nombre en pantalla es el nombre de tu Muse. El nombre del Muse del autor nunca aparece fijo en pantalla, y hasta que el nombre llega, la pantalla muestra «Muse».
+
 Tu pantalla se crea como un espacio de Muse: tu cámara se añade dentro de tu Muse de siempre. No hace falta otra aplicación.
 
 Operador: moonstone (proyecto personal)

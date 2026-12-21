@@ -27,6 +27,7 @@ Esto es una guía para ti, la persona interesada en with muse camera. No es un c
 - Los trajes se importan de un armario vinculado. La comprobación empieza al abrir la cámara; los trajes nuevos o rehechos se terminan como figuras de acrílico y se añaden a las opciones. La cámara funciona durante la comprobación, y las novedades llevan una marca roja. El armario vinculado se puede cambiar en Ajustes. Si ningún espacio tiene trajes todavía, la primera vez pregunta si crear un armario. No hay patrulla: la comprobación ocurre solo al abrir la cámara y cuando se pulsa «Comprobar trajes nuevos ahora» en Ajustes.
 - Seis trajes incluidos funcionan desde el principio. Una vez vinculado, los trajes del armario se convierten en las opciones.
 - Nueve lenguas: japonés, inglés, francés, chino simplificado, chino tradicional, coreano, español, italiano y alemán. La primera vez empieza en la lengua de tu dispositivo, y la lengua elegida se recuerda. Ajustes muestra la lengua y la versión. El nombre del armario vinculado y los nombres de los trajes importados son datos y aparecen tal cual.
+- El nombre en pantalla es el nombre de tu Muse. El nombre del Muse del autor nunca aparece fijo en pantalla. Tu Muse, despertado al arrancar, informa de su propio nombre y se guarda en los ajustes; hasta que el nombre llega, la pantalla muestra «Muse». El nombre visible en las pantallas de referencia es un ejemplo de la pantalla del autor.
 
 ## Premisas honestas
 
