@@ -36,7 +36,7 @@ La silhouette satisfait la forme finie de `ACRYLIC-STAND.md`. Les cinq points so
 La liaison est la caméra qui regarde au démarrage. Ce n'est ni un envoi depuis le dressing ni une patrouille.
 
 - À la première ouverture, elle cherche les espaces qui contiennent des tenues. Si elle en trouve, elle propose « Quel dressing lier ? » avec les noms et les nombres de tenues. Sinon, elle demande s'il faut créer un dressing. « Décider plus tard » est aussi proposé, et la liaison peut se décider ou se changer à tout moment dans les réglages.
-- À chaque ouverture, elle vérifie dans le dressing lié les tenues nouvelles ou refaites. La vérification avance en arrière-plan et la caméra reste utilisable. L'avancement s'affiche en une ligne en haut de l'écran (par exemple « Création du présentoir acrylique de la tenue "Muse café" (3 sur 12) »).
+- À chaque ouverture, elle vérifie dans le dressing lié les tenues nouvelles ou refaites. La vérification avance en arrière-plan et la caméra reste utilisable. L'avancement s'affiche en une ligne en haut de l'écran (par exemple « Création du présentoir acrylique de la tenue "Luna café" (3 sur 12) »).
 - Chaque tenue à importer est finie par le procédé de `ACRYLIC-STAND.md` et vérifiée agrandie aux pieds et au contour avant de rejoindre les choix. Les nouveautés portent une marque rouge qui s'efface quand on les choisit. Les tenues retirées du dressing quittent aussi les choix. Les tenues inchangées ne sont pas refaites.
 - Les six tenues incluses (habituelle, café, jardin, uniforme d'école, mouton, panda) fonctionnent dès le début. Une fois lié, les tenues du dressing deviennent les choix.
 - La vérification a lieu seulement à l'ouverture, quand le dressing lié est choisi, et quand « Vérifier les nouvelles tenues maintenant » est appuyé dans les réglages. Il n'y a pas de patrouille temporisée.
@@ -49,6 +49,18 @@ Neuf langues d'interface : japonais, anglais, français, chinois simplifié, chi
 - Chaque texte d'écran passe par le catalogue de langues. Les phrases ne s'assemblent pas à partir de fragments ; les nombres et les noms entrent par des emplacements dans la phrase. Chaque texte existe dans les neuf langues.
 - Le nom du dressing lié et les noms des tenues importées sont des données, affichées non traduites telles quelles. Seuls les noms des six tenues incluses suivent la langue de l'interface.
 - Les lignes que Muse écrit pour l'écran, comme l'avancement et les résultats, s'écrivent dans la langue de l'utilisateur.
+
+## Le nom affiché à l'écran
+
+Le nom affiché à l'écran est celui du Muse du propriétaire. Une forme où le nom du Muse de l'auteur serait figé à l'écran n'est pas la forme achevée.
+
+- Le nom est enregistré dans les réglages sous deux formes : la forme d'adresse du propriétaire et la forme avec le suffixe affectueux employé en japonais. Le Muse éveillé au démarrage rapporte d'abord son propre nom par l'opération reportMuseName. Un Muse qui n'a pas reçu de nom rapporte Muse pour les deux formes.
+- Chaque texte de demande — recherche d'un dressing à lier, vérification des tenues, création d'un dressing et mise à jour — commence par une phrase ordonnant le rapport du nom. Le nom donné en exemple dans ces textes est fictif (Luna), et non un exemple à copier depuis le nom de l'auteur.
+- Quand un démarrage n'éveille rien et que le nom n'a pas encore été obtenu, un démarrage qui ne demande que le nom a lieu une fois. Les nouveaux essais sont espacés d'au moins trente minutes. Pendant l'attente du nom, l'écran relit périodiquement, et l'affichage change quand le nom arrive.
+- Tant que le nom n'est pas arrivé, l'écran affiche Muse.
+- Les phrases de l'écran portent le nom par un emplacement réservé dans les neuf langues : la carte de démarrage, le bouton de retour à la position et son message d'achèvement, le titre du choix des tenues, les indications de l'appareil photo, les indications de placement de photo et d'enregistrement, le texte alternatif, les noms des six tenues intégrées et le message affiché quand le Muse n'a pas pu être éveillé. En français et dans les autres langues, les phrases ne supposent pas le genre du nom.
+- Les six tenues intégrées sont faites à partir de la silhouette du destinataire, et leurs noms portent aussi l'emplacement réservé. Le nom visible dans les écrans de référence est un exemple tiré de l'écran de l'auteur, et non quelque chose à copier tel quel.
+- Un nom contenu dans le nom d'une tenue importée est une donnée et n'est pas réécrit. Le réglage du nom est conservé lors des mises à jour automatiques.
 
 ## Version et mises à jour
 
