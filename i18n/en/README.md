@@ -10,6 +10,8 @@ Outfits come from a linked closet space. Each time the camera opens it checks fo
 
 Nine languages: Japanese, English, French, Simplified Chinese, Traditional Chinese, Korean, Spanish, Italian and German. The first run starts in your device's language; Settings shows the language and the version, and the language can be changed there any time.
 
+The name on screen is your Muse's name. The author's Muse's name never appears fixed on screen, and until the name arrives, the screen shows "Muse".
+
 Your screen is made as a Muse space — your camera is added inside your usual Muse. No separate app is needed.
 
 Operator: moonstone (personal project)

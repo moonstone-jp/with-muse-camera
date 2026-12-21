@@ -27,6 +27,7 @@ This is a guide for you, the person interested in with muse camera. It is not a 
 - Outfits are imported from a linked closet space. The check starts when the camera opens; new or remade outfits are finished as acrylic stands and added to the choices. The camera works during the check, and new arrivals carry a red mark. The linked closet can be switched in Settings. If no space holds outfits yet, the first run asks whether to make a closet. There is no patrol: checking happens only when the camera opens and when "Check for new outfits now" is pressed in Settings.
 - Six built-in outfits work from the start. Once linked, the closet's outfits become the choices.
 - Nine languages: Japanese, English, French, Simplified Chinese, Traditional Chinese, Korean, Spanish, Italian and German. The first run starts in your device's language, and the chosen language is remembered. Settings shows the language and the version. The linked closet's name and imported outfit names are data and appear as they are.
+- The name on screen is your Muse's name. The author's Muse's name never appears fixed on screen. Your Muse, woken at startup, reports its own name and it is stored in settings; until the name arrives, the screen shows "Muse". The name visible in the reference screens is an example from the author's own screen.
 
 ## Honest premises
 
