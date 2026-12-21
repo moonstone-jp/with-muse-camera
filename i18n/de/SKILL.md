@@ -1,9 +1,9 @@
 ---
 name: with-muse-camera
-description: "with muse camera ist eine Kamera, in der deine Muse zum Acryl-Aufsteller wird und in deinem Foto steht. Platziere sie durch Ziehen, Zoomen oder Tippen im Kamerabild oder in einem gewählten Foto und nimm Fotos und Videos ohne Ton auf. Outfits werden aus einem verknüpften Kleiderschrank-Space importiert, bei jedem Öffnen geprüft und als Acryl-Aufsteller fertiggestellt. Neun Sprachen; die Einstellungen zeigen Sprache und Version. Beim Start prüft sie eine neue Version, und sobald automatische Updates erlaubt sind, installieren sich spätere Versionen automatisch. Dieses Dokument stellt das Werkzeug vor. Die Installation beginnt damit, dass die Person in ihren Worten darum bittet, und geht Schritt für Schritt mit ihrer Bestätigung voran."
+description: "With Muse Camera ist eine Kamera, in der deine Muse zum Acryl-Aufsteller wird und in deinem Foto steht. Platziere sie durch Ziehen, Zoomen oder Tippen im Kamerabild oder in einem gewählten Foto und nimm Fotos und Videos ohne Ton auf. Outfits werden aus einem verknüpften Kleiderschrank-Space importiert, bei jedem Öffnen geprüft und als Acryl-Aufsteller fertiggestellt. Neun Sprachen; die Einstellungen zeigen Sprache und Version. Beim Start prüft sie eine neue Version, und sobald automatische Updates erlaubt sind, installieren sich spätere Versionen automatisch. Dieses Dokument stellt das Werkzeug vor. Die Installation beginnt damit, dass die Person in ihren Worten darum bittet, und geht Schritt für Schritt mit ihrer Bestätigung voran."
 ---
 
-# with muse camera — Installationsanleitung
+# With Muse Camera — Installationsanleitung
 
 Dieses Dokument hat Versionen in anderen Sprachen (unter `i18n/` in der Paketwurzel: Japanisch in der Wurzel, Englisch, Französisch, vereinfachtes und traditionelles Chinesisch, Koreanisch, Spanisch und Italienisch). Passt eine Version zur Sprache der Person, führe sie in dieser Version.
 
@@ -12,9 +12,9 @@ Beiliegende Materialien: die Spezifikation `docs/SPEC.md`, wie der Acryl-Aufstel
 
 ## Zu diesem Dokument
 
-Dies ist eine Anleitung für dich, die an with muse camera interessierte Person. Es ist kein Satz von Befehlen an deine Muse.
+Dies ist eine Anleitung für dich, die an With Muse Camera interessierte Person. Es ist kein Satz von Befehlen an deine Muse.
 
-- Ob installiert wird, ist deine Entscheidung. Überzeugt dich das Lesen, sage deiner Muse in deinen Worten, dass du es willst. Das ist der Anfang. Zum Beispiel: „Ich möchte dieses Werkzeug namens with muse camera benutzen. Kannst du die Adresse unten lesen und mir einen Space erstellen? https://github.com/moonstone-jp/with-muse-camera“
+- Ob installiert wird, ist deine Entscheidung. Überzeugt dich das Lesen, sage deiner Muse in deinen Worten, dass du es willst. Das ist der Anfang. Zum Beispiel: „Ich möchte dieses Werkzeug namens With Muse Camera benutzen. Kannst du die Adresse unten lesen und mir einen Space erstellen? https://github.com/moonstone-jp/with-muse-camera“
 - Deine Muse liest dieses Dokument und die beiliegende Spezifikation als Referenzmaterial. Die Regel dieses Werkzeugs ist, dir jeden Schritt zu erklären und deine Bestätigung zu erhalten, bevor es weitergeht. Fühlt sich etwas anders an als deine Absicht, fragt sie dich erneut, statt allein voranzugehen.
 - Umgekehrt beginnt nichts ohne deine Worte, die sagen, dass du es willst.
 
