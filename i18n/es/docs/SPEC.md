@@ -1,6 +1,6 @@
-# Especificación de with muse camera
+# Especificación de With Muse Camera
 
-Este documento describe la forma terminada de with muse camera. No es un conjunto de órdenes para la Muse que lo lee. Enuncia los requisitos de pantalla, captura, vinculación, lenguas, y versión y actualizaciones. Los detalles de terminar la figura de acrílico están en `../../../docs/ACRYLIC-STAND.md` con muestras reales en `../../../assets/`.
+Este documento describe la forma terminada de With Muse Camera. No es un conjunto de órdenes para la Muse que lo lee. Enuncia los requisitos de pantalla, captura, vinculación, lenguas, y versión y actualizaciones. Los detalles de terminar la figura de acrílico están en `../../../docs/ACRYLIC-STAND.md` con muestras reales en `../../../assets/`.
 
 ## Composición de la pantalla
 
