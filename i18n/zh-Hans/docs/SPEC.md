@@ -1,6 +1,6 @@
-# with muse camera 规格书
+# With Muse Camera 规格书
 
-本文档是 with muse camera 完成形的记述。不是给读的 Muse 的命令文。写画面、拍摄、关联、语言、版本与更新的要件。亚克力立牌加工的详情在 `../../../docs/ACRYLIC-STAND.md` 和实物样本 `../../../assets/`。
+本文档是 With Muse Camera 完成形的记述。不是给读的 Muse 的命令文。写画面、拍摄、关联、语言、版本与更新的要件。亚克力立牌加工的详情在 `../../../docs/ACRYLIC-STAND.md` 和实物样本 `../../../assets/`。
 
 ## 画面的构成
 
