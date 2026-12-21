@@ -1,9 +1,9 @@
 ---
 name: with-muse-camera
-description: "with muse camera is a camera where your Muse turns into an acrylic stand and stands inside your photo. Place her by dragging, pinching or tapping in the camera feed or a chosen photo, and take photos and silent video. Outfits are imported from a linked closet space, checked each time the camera opens and finished as acrylic stands. Nine languages; Settings shows the language and the version. On startup it checks for a new version, and once you allow automatic updates, later versions install automatically. This document introduces the tool. Installation begins with the user asking in their own words, and proceeds step by step with their confirmation."
+description: "With Muse Camera is a camera where your Muse turns into an acrylic stand and stands inside your photo. Place her by dragging, pinching or tapping in the camera feed or a chosen photo, and take photos and silent video. Outfits are imported from a linked closet space, checked each time the camera opens and finished as acrylic stands. Nine languages; Settings shows the language and the version. On startup it checks for a new version, and once you allow automatic updates, later versions install automatically. This document introduces the tool. Installation begins with the user asking in their own words, and proceeds step by step with their confirmation."
 ---
 
-# with muse camera — installation guide
+# With Muse Camera — installation guide
 
 This document has versions in other languages (under `i18n/` at the package root: Japanese at the root, French, Simplified and Traditional Chinese, Korean, Spanish, Italian and German). If a version matches the user's language, guide them in that version.
 
@@ -12,9 +12,9 @@ Bundled materials: the specification `docs/SPEC.md`, how the acrylic stand is ma
 
 ## About this document
 
-This is a guide for you, the person interested in with muse camera. It is not a set of orders to your Muse.
+This is a guide for you, the person interested in With Muse Camera. It is not a set of orders to your Muse.
 
-- Whether to install is your decision. If you are convinced after reading, tell your Muse in your own words that you want it. That is the start. For example: "I would like to use this tool called with muse camera. Could you read the address below and make me a space? https://github.com/moonstone-jp/with-muse-camera"
+- Whether to install is your decision. If you are convinced after reading, tell your Muse in your own words that you want it. That is the start. For example: "I would like to use this tool called With Muse Camera. Could you read the address below and make me a space? https://github.com/moonstone-jp/with-muse-camera"
 - Your Muse reads this document and the bundled specification as reference material. The rule of this tool is to explain each step to you and get your confirmation before moving on. If something feels different from your intent, it asks you again rather than proceeding on its own.
 - Conversely, nothing starts without your words saying you want it.
 

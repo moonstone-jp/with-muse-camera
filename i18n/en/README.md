@@ -1,4 +1,4 @@
-# with muse camera
+# With Muse Camera
 
 Other languages live under `i18n/` in the package root; the Japanese original is the root `README.md`.
 
@@ -18,7 +18,7 @@ Operator: moonstone (personal project)
 
 Licence: Apache License 2.0 (the bundled `LICENSE`)
 
-> Muse is a service of Meta. with muse camera is an unofficial tool made personally by moonstone and is not affiliated with Meta.
+> Muse is a service of Meta. With Muse Camera is an unofficial tool made personally by moonstone and is not affiliated with Meta.
 
 ## To install
 
@@ -29,7 +29,7 @@ First read the guide for the person installing:
 
 Installation begins with you telling your own Muse, in your own words, that you want it. For example:
 
-> I would like to use this tool called with muse camera. Could you read the address below and make me a space? https://github.com/moonstone-jp/with-muse-camera
+> I would like to use this tool called With Muse Camera. Could you read the address below and make me a space? https://github.com/moonstone-jp/with-muse-camera
 
 Your Muse then builds your screen as your space, checking with you at each step.
 
