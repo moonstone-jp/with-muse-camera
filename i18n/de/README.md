@@ -8,7 +8,7 @@ Im Kamerabild oder in einem gewählten Foto steht ihre Figur ausgestanzt in eine
 
 Outfits kommen aus einem verknüpften Kleiderschrank-Space. Bei jedem Öffnen prüft die Kamera neue Outfits und übernimmt sie, als Acryl-Aufsteller fertiggestellt, während die Kamera benutzbar bleibt. Hat noch kein Space Outfits, fragt das erste Öffnen, ob ein Kleiderschrank erstellt werden soll.
 
-Wenn Sie noch nie einen Kleiderschrank erstellt haben, bitten Sie im Chat: „Mach ein neues Outfit und leg es in den Kleiderschrank.“ Jedes Mal, wenn Sie darum bitten, kommt neue Kleidung hinzu, und sie erscheint beim nächsten Öffnen der Kamera in den Auswahlmöglichkeiten. Wenn Sie zum ersten Mal einen Kleiderschrank erstellen, und jedes Mal, wenn Sie ein neues Outfit machen, erstellen Sie das Bild des Outfits mit transparentem Hintergrund. Mit transparentem Hintergrund lässt sich die Figur sauber entlang ihrer Kontur ausschneiden und als Acryl-Aufsteller fertigen.
+Wenn Sie noch nie einen Kleiderschrank erstellt haben, bitten Sie im Chat: „Mach ein neues Outfit und leg es in den Kleiderschrank.“ Jedes Mal, wenn Sie darum bitten, kommt neue Kleidung hinzu, und sie erscheint beim nächsten Öffnen der Kamera in den Auswahlmöglichkeiten.
 
 Neun Sprachen: Japanisch, Englisch, Französisch, vereinfachtes Chinesisch, traditionelles Chinesisch, Koreanisch, Spanisch, Italienisch und Deutsch. Das erste Öffnen beginnt in der Sprache deines Geräts; die Einstellungen zeigen Sprache und Version, und die Sprache lässt sich dort jederzeit ändern.
 
