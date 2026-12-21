@@ -29,6 +29,7 @@ Die Figur erfüllt die fertige Form von `ACRYLIC-STAND.md`. Die fünf Punkte sin
 - Ein Foto zu wählen macht es zum Hintergrund, mit korrigierter Ausrichtung.
 - Ein Foto setzt Hintergrund und Figur nach dem Bildschirmausschnitt zusammen und zeigt einen Ergebnisbildschirm, der gespeichert werden kann; er sagt auch, dass langes Drücken speichert.
 - Video ist ohne Ton, bis zu einer Minute. Während der Aufnahme zeigen sich eine rote Markierung und die verstrichene Zeit und die Figur lässt sich bewegen. Kamerawechsel und Fotowahl sind während der Aufnahme nicht verfügbar, und der Bildschirm sagt das. Wo Video nicht verfügbar ist, sagt der Bildschirm das und Fotos funktionieren trotzdem.
+- Das Speichern folgt der Umgebung. Wo Herunterladen funktioniert, speichert „Speichern“ direkt. Wo von einem Programm ausgelöste Downloads nicht angenommen werden (iPhone, iPad und dergleichen), bleibt das aufgenommene Foto oder Video auf dem Ergebnisbildschirm, und „Speichern“ öffnet den Teilen-Bildschirm, wo „Bild sichern“ oder „Video sichern“ es speichert. Die Führung zum Teilen-Bildschirm gibt es in allen neun Sprachen. Eine Form, die endet, ohne speichern zu können, ist nicht die fertige Form.
 - Kann die Kamera nicht benutzt werden, wird die Erlaubnis nicht erteilt oder keine Kamera gefunden, erhält jeder Fall seine eigene verständliche Zeile mit Führung zu „Foto wählen“.
 
 ## Einen Kleiderschrank verknüpfen
