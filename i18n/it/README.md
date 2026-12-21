@@ -8,7 +8,7 @@ Nell'immagine della fotocamera o in una foto scelta, la sua figura sta fustellat
 
 Gli abiti vengono da un guardaroba collegato. A ogni apertura la fotocamera controlla i nuovi abiti e li importa, finiti come figurette in acrilico, mentre la fotocamera resta utilizzabile. Se nessuno spazio contiene ancora abiti, la prima apertura chiede se creare un guardaroba.
 
-Se non hai mai creato un guardaroba, chiedi nella chat: «Fai un nuovo abito e mettilo nel guardaroba». Ogni volta che lo chiedi, i vestiti nuovi continuano ad aumentare, e si uniscono alle scelte alla prossima apertura della fotocamera. Quando crei un guardaroba per la prima volta, e ogni volta che fai un nuovo abito, fai l’immagine dell’abito con lo sfondo trasparente. Con lo sfondo trasparente, la figura può essere ritagliata pulitamente lungo il suo contorno e finita come espositore in acrilico.
+Se non hai mai creato un guardaroba, chiedi nella chat: «Fai un nuovo abito e mettilo nel guardaroba». Ogni volta che lo chiedi, i vestiti nuovi continuano ad aumentare, e si uniscono alle scelte alla prossima apertura della fotocamera.
 
 Nove lingue: giapponese, inglese, francese, cinese semplificato, cinese tradizionale, coreano, spagnolo, italiano e tedesco. La prima apertura comincia nella lingua del tuo dispositivo; le impostazioni mostrano la lingua e la versione, e la lingua si può cambiare lì in qualsiasi momento.
 
