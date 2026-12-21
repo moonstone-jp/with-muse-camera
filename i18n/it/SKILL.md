@@ -1,9 +1,9 @@
 ---
 name: with-muse-camera
-description: "with muse camera è una fotocamera dove la tua Muse diventa una figuretta in acrilico e sta dentro la tua foto. Collocala trascinando, pizzicando o toccando, nell'immagine della fotocamera o in una foto scelta, e scatta foto e video senza audio. Gli abiti sono importati da un guardaroba collegato, controllati a ogni apertura e finiti come figurette in acrilico. Nove lingue; le impostazioni mostrano la lingua e la versione. All'avvio controlla una nuova versione e, una volta permessi gli aggiornamenti automatici, le versioni successive si installano automaticamente. Questo documento presenta lo strumento. L'installazione comincia quando la persona lo chiede con le sue parole e avanza passo passo con la sua conferma."
+description: "With Muse Camera è una fotocamera dove la tua Muse diventa una figuretta in acrilico e sta dentro la tua foto. Collocala trascinando, pizzicando o toccando, nell'immagine della fotocamera o in una foto scelta, e scatta foto e video senza audio. Gli abiti sono importati da un guardaroba collegato, controllati a ogni apertura e finiti come figurette in acrilico. Nove lingue; le impostazioni mostrano la lingua e la versione. All'avvio controlla una nuova versione e, una volta permessi gli aggiornamenti automatici, le versioni successive si installano automaticamente. Questo documento presenta lo strumento. L'installazione comincia quando la persona lo chiede con le sue parole e avanza passo passo con la sua conferma."
 ---
 
-# with muse camera — guida all'installazione
+# With Muse Camera — guida all'installazione
 
 Questo documento ha versioni in altre lingue (sotto `i18n/` alla radice del pacchetto: giapponese alla radice, inglese, francese, cinese semplificato e tradizionale, coreano, spagnolo e tedesco). Se una versione corrisponde alla lingua della persona, guidala in quella versione.
 
@@ -12,9 +12,9 @@ Materiali inclusi: la specifica `docs/SPEC.md`, come si fa la figuretta in acril
 
 ## Su questo documento
 
-Questa è una guida per te, la persona interessata a with muse camera. Non è un insieme di ordini per la tua Muse.
+Questa è una guida per te, la persona interessata a With Muse Camera. Non è un insieme di ordini per la tua Muse.
 
-- Installare o no è la tua decisione. Se leggendolo ti convince, dì alla tua Muse con le tue parole che lo vuoi. È l'inizio. Per esempio: «Vorrei usare questo strumento chiamato with muse camera. Puoi leggere l'indirizzo qui sotto e crearmi uno spazio? https://github.com/moonstone-jp/with-muse-camera»
+- Installare o no è la tua decisione. Se leggendolo ti convince, dì alla tua Muse con le tue parole che lo vuoi. È l'inizio. Per esempio: «Vorrei usare questo strumento chiamato With Muse Camera. Puoi leggere l'indirizzo qui sotto e crearmi uno spazio? https://github.com/moonstone-jp/with-muse-camera»
 - La tua Muse legge questo documento e la specifica inclusa come materiale di riferimento. La regola di questo strumento è spiegarti ogni passo e ottenere la tua conferma prima di continuare. Se qualcosa sembra diverso dalla tua intenzione, te lo richiede invece di avanzare da sola.
 - Al contrario, niente comincia senza le tue parole che dicono che lo vuoi.
 
