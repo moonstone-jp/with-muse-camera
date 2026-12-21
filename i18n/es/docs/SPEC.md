@@ -1,0 +1,66 @@
+# Especificación de with muse camera
+
+Este documento describe la forma terminada de with muse camera. No es un conjunto de órdenes para la Muse que lo lee. Enuncia los requisitos de pantalla, captura, vinculación, lenguas, y versión y actualizaciones. Los detalles de terminar la figura de acrílico están en `../../../docs/ACRYLIC-STAND.md` con muestras reales en `../../../assets/`.
+
+## Composición de la pantalla
+
+La pantalla es una sola columna: la vista de la cámara arriba, el panel de controles abajo. Sin banda de título ni logotipo.
+
+- Vista de la cámara: el fondo es la imagen de la cámara, una foto elegida o un paisaje de muestra. La figura se sostiene como figura de acrílico. Arriba a la izquierda, una línea de ayuda; arriba a la derecha, tres botones redondos (el engranaje de ajustes, el cambio de cámara frontal/trasera, y un marco con un punto central que restaura posición y tamaño). Pulsar restaurar muestra una línea que nombra lo que hizo y un anillo que se extiende desde sus pies, para que la pulsación reaccione visiblemente incluso en la posición inicial.
+- Panel de controles: opciones de traje (figuras pequeñas con nombres en fila, marca roja en las novedades), un deslizador de tamaño, cambio foto/vídeo, elegir una foto, el disparador, invertir izquierda y derecha. Una línea de estado se sitúa bajo el panel.
+- Ajustes: una hoja desde abajo. Elección de lengua (nueve, cada una nombrada en sí misma), actualización automática sí/no con su explicación, la versión, elección del armario vinculado, comprobar trajes nuevos ahora, la hora y el resultado de la última comprobación, volver a buscar espacios con trajes, cerrar.
+
+No añadir pantallas extra. Añadir pantallas de estado o explicaciones no escritas en esta especificación no es la forma terminada.
+
+## La figura de acrílico
+
+La figura cumple la forma terminada de `ACRYLIC-STAND.md`. Los cinco puntos son todos obligatorios; faltar cualquiera no es la forma terminada.
+
+1. Un recorte limpio, sin restos blancos ni banda de sombra entre los pies, bajo los pies o fuera del contorno.
+2. Un margen de placa transparente troquelada alrededor del contorno (alrededor del 1 por ciento de la altura, azul pálido, opacidad de unos 0,28, unos 0,7 en el borde exterior).
+3. Unos 0,3 milímetros de grosor de placa visible en todas partes (0,0075 de la altura). La pared lateral de la base es 2,1 veces eso y se lee más gruesa que la placa de la figura.
+4. La base está detrás de los pies, y la parte de su borde que los solapa nunca se ve; solo se ve lo que sobresale más allá y delante de los pies. El orden de dibujo — pared lateral de la base, parte superior de la base, capas de grosor de la placa, margen de la placa, figura — es el mismo en pantalla, en fotos y en vídeo.
+5. Figura y base se balancean juntas como una sola pieza (periodo de 1500 milisegundos, amplitud del 2,4 por ciento de la altura). El movimiento reescribe la posición desde el programa en cada fotograma, así que no se detiene con el ajuste de reducir movimiento del teléfono. La composición de foto y vídeo usa el mismo reloj y la misma curva.
+
+## Manejo y captura
+
+- Arrastrar para mover, pellizcar con dos dedos para tamaño, inclinación y movimiento, tocar para ir allí. En un ordenador la rueda del ratón cambia el tamaño. El deslizador de tamaño también.
+- La cámara cambia entre frontal y trasera. La frontal se muestra en espejo, y las fotos y el vídeo mantienen la misma orientación.
+- Elegir una foto la convierte en fondo, con su orientación corregida.
+- Una foto compone fondo y figura según el recorte de la pantalla y muestra una pantalla de resultado que se puede guardar; también dice que mantener pulsado guarda.
+- El vídeo es sin sonido, hasta un minuto. Mientras graba se muestran una marca roja y el tiempo transcurrido y la figura se puede mover. Cambiar de cámara y elegir una foto no están disponibles mientras graba, y la pantalla lo dice. Donde el vídeo no está disponible, la pantalla lo dice y las fotos siguen funcionando.
+- Cuando la cámara no se puede usar, no se concede el permiso o no se encuentra cámara, cada caso recibe su propia línea comprensible con guía hacia «Elegir una foto».
+
+## Vincular un armario
+
+Vincular es la cámara mirando al arrancar. No es ni un envío desde el lado del armario ni una patrulla.
+
+- La primera vez busca espacios que tengan trajes. Si los encuentra, ofrece «¿Qué armario vinculamos?» con nombres y cantidades de trajes. Si no, pregunta si crear un armario. «Decidirlo luego» también se ofrece, y la vinculación se puede decidir o cambiar en cualquier momento en Ajustes.
+- Cada vez que abres la cámara, comprueba en el armario vinculado si hay trajes nuevos o rehechos. La comprobación avanza en segundo plano y la cámara sigue usable. El progreso se muestra en una línea en la parte superior de la pantalla (por ejemplo, «Haciendo la figura de acrílico del traje "Muse de café" (3 de 12)»).
+- Cada traje a importar se termina con el proceso de `ACRYLIC-STAND.md` y se comprueba ampliado en los pies y el contorno antes de unirse a las opciones. Las novedades llevan una marca roja que se borra al elegirlas. Los trajes retirados del armario también salen de las opciones. Los trajes sin cambios no se rehacen.
+- Los seis incluidos (de siempre, café, jardín, uniforme escolar, ovejita, panda) funcionan desde el principio. Una vez vinculado, los trajes del armario se convierten en las opciones.
+- La comprobación ocurre solo al abrir la cámara, cuando se elige el armario vinculado, y cuando se pulsa «Comprobar trajes nuevos ahora» en Ajustes. No hay patrulla temporizada.
+
+## Lenguas
+
+Nueve lenguas de interfaz: japonés, inglés, francés, chino simplificado, chino tradicional, coreano, español, italiano y alemán.
+
+- La primera vez empieza en la lengua del dispositivo y la guarda. Después, solo la lengua guardada es la lengua de la interfaz; la lengua del dispositivo no se vuelve a leer. Se puede cambiar en cualquier momento en Ajustes y se mantiene tras salir y volver.
+- Cada texto de pantalla pasa por el catálogo de lenguas. Las frases no se ensamblan desde fragmentos; los números y nombres entran por marcadores dentro de la frase. Cada texto existe en las nueve lenguas.
+- El nombre del armario vinculado y los nombres de los trajes importados son datos, mostrados sin traducir tal cual. Solo los nombres de los seis trajes incluidos siguen la lengua de la interfaz.
+- Las líneas que Muse escribe para la pantalla, como el progreso y los resultados, se escriben en la lengua de la persona.
+
+## Versión y actualizaciones
+
+- La versión son tres números (por ejemplo 1.0.0) y se muestra en Ajustes junto a la lengua. La versión actual se publica en el `version.json` del lugar de distribución.
+- Cada vez que abres la cámara, lee el `version.json` del lugar de distribución (https://github.com/moonstone-jp/with-muse-camera). Solo se lee el número de versión, y solo se cree una forma simple de tres números. Si la comprobación falla, la cámara sigue funcionando y vuelve a comprobar en la próxima apertura.
+- Cuando se encuentra una versión nueva por primera vez, la pantalla pide una sola vez permiso de actualización automática. Permitirlo instala esa versión, y cada versión posterior se instala automáticamente sin preguntar. Negarlo salta esa versión, y la siguiente se preguntará de nuevo. En ambos casos se puede cambiar luego en Ajustes.
+- Mientras se aplica una actualización, la pantalla muestra que está actualizando, con el número de versión y el progreso. La cámara sigue usable. Al terminar, una línea de resultado queda en Ajustes. Si falla, esa versión sigue disponible y la próxima apertura puede reintentarlo.
+- Actualizar lee el documento de actualización de la versión (`../../docs/updates/`), la forma completa actual de lo que cambió, y se ajusta a él conservando los datos de la persona (armario vinculado, trajes importados, lengua, permiso de actualización automática), incluido que la pantalla de versión pase a ser la nueva versión.
+
+## Forma de la distribución
+
+- La entrada es `SKILL.md`, una guía para personas. El contenido es esta especificación, cómo se hace la figura de acrílico con muestras reales, pantallas de referencia, documentos de actualización por versión, las demás lenguas, `version.json`, `CHANGELOG.md` y `LICENSE`.
+- Los documentos se escriben como especificaciones, no como órdenes en segunda persona para la Muse que los lee. Las condiciones del mecanismo se escriben abiertamente, nunca ocultas.
+- La figura de muestra es la Muse estándar y no se instala tal cual como figura de la persona destinataria; su propia figura se termina con el mismo proceso. Ningún registro personal ni material de trajes está en la distribución.
+- Publicar una versión nueva eleva la versión en `version.json`, la registra en `CHANGELOG.md` y coloca el documento de actualización de esa versión (la forma completa actual de lo que cambió) en `docs/updates/`.
