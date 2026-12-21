@@ -1,0 +1,66 @@
+# Spécification de with muse camera
+
+Ce document décrit la forme finie de with muse camera. Ce n'est pas un ensemble d'ordres pour la Muse qui le lit. Il énonce les exigences pour l'écran, la prise de vue, la liaison, les langues, la version et les mises à jour. Les détails de la finition du présentoir acrylique sont dans `../../../docs/ACRYLIC-STAND.md` avec des échantillons réels dans `../../../assets/`.
+
+## Composition de l'écran
+
+L'écran est une seule colonne : la vue de la caméra en haut, le panneau de commandes en bas. Aucune bande de titre ni de logo.
+
+- Vue de la caméra : le fond est l'image de la caméra, une photo choisie ou un paysage d'échantillon. La silhouette se tient en présentoir acrylique. En haut à gauche, une ligne d'aide ; en haut à droite, trois boutons ronds (l'engrenage des réglages, le basculement caméra avant/arrière, et un cadre avec un point central qui rétablit position et taille). Appuyer sur le rétablissement montre une ligne nommant ce qu'il a fait et un anneau qui s'étend depuis ses pieds, pour que l'appui réagisse visiblement même à la position de départ.
+- Panneau de commandes : choix des tenues (petites silhouettes avec noms en rangée, marque rouge sur les nouveautés), curseur de taille, bascule photo/vidéo, choisir une photo, le déclencheur, inverser gauche et droite. Une ligne d'état se trouve sous le panneau.
+- Réglages : une feuille depuis le bas. Choix de la langue (neuf, chacune nommée dans elle-même), mise à jour automatique oui/non avec son explication, la version, choix du dressing lié, vérifier les nouvelles tenues maintenant, l'heure et le résultat de la dernière vérification, rechercher à nouveau les espaces contenant des tenues, fermer.
+
+Ne pas ajouter d'affichages supplémentaires. Ajouter des affichages d'état ou des explications non écrits dans cette spécification n'est pas la forme finie.
+
+## La silhouette en présentoir acrylique
+
+La silhouette satisfait la forme finie de `ACRYLIC-STAND.md`. Les cinq points sont tous requis ; en manquer un n'est pas la forme finie.
+
+1. Un détourage propre, sans reste blanc ni bande d'ombre entre les pieds, sous les pieds ou hors du contour.
+2. Une marge de plaque transparente découpée autour du contour (environ 1 pour cent de la hauteur, bleu pâle, opacité environ 0,28, environ 0,7 au bord extérieur).
+3. Environ 0,3 millimètre d'épaisseur de plaque visible partout (0,0075 de la hauteur). La paroi latérale du socle vaut 2,1 fois cela et se lit plus épaisse que la plaque de la silhouette.
+4. Le socle est derrière les pieds, et la partie de son bord qui les recouvre ne se voit jamais ; seul ce qui dépasse au-delà et devant les pieds est visible. L'ordre de dessin — paroi latérale du socle, dessus du socle, couches d'épaisseur de la plaque, marge de la plaque, silhouette — est le même à l'écran, sur les photos et dans les vidéos.
+5. La silhouette et le socle se balancent ensemble d'une seule pièce (période 1500 millisecondes, amplitude 2,4 pour cent de la hauteur). Le mouvement réécrit la position depuis le programme à chaque image, donc il ne s'arrête pas sous le réglage de réduction des mouvements du téléphone. La composition photo et vidéo utilise la même horloge et la même courbe.
+
+## Manipulation et prise de vue
+
+- Glisser pour déplacer, pincer à deux doigts pour la taille, l'inclinaison et le déplacement, toucher pour aller là. Sur un ordinateur, la molette change la taille. Le curseur de taille aussi.
+- La caméra bascule entre avant et arrière. La caméra avant s'affiche en miroir, et les photos et vidéos gardent la même orientation.
+- Choisir une photo en fait le fond, avec son orientation corrigée.
+- Une photo compose le fond et la silhouette selon le recadrage de l'écran et montre un écran de résultat enregistrable ; il dit aussi que l'appui long enregistre.
+- La vidéo est sans le son, jusqu'à une minute. Pendant l'enregistrement, une marque rouge et le temps écoulé s'affichent et la silhouette peut bouger. Le basculement de caméra et le choix d'une photo sont indisponibles pendant l'enregistrement, et l'écran le dit. Là où la vidéo est indisponible, l'écran le dit et les photos fonctionnent toujours.
+- Quand la caméra ne peut pas être utilisée, l'autorisation n'est pas accordée ou aucune caméra n'est trouvée, chaque cas reçoit sa propre ligne compréhensible avec un guidage vers « Choisir une photo ».
+
+## Liaison d'un dressing
+
+La liaison est la caméra qui regarde au démarrage. Ce n'est ni un envoi depuis le dressing ni une patrouille.
+
+- À la première ouverture, elle cherche les espaces qui contiennent des tenues. Si elle en trouve, elle propose « Quel dressing lier ? » avec les noms et les nombres de tenues. Sinon, elle demande s'il faut créer un dressing. « Décider plus tard » est aussi proposé, et la liaison peut se décider ou se changer à tout moment dans les réglages.
+- À chaque ouverture, elle vérifie dans le dressing lié les tenues nouvelles ou refaites. La vérification avance en arrière-plan et la caméra reste utilisable. L'avancement s'affiche en une ligne en haut de l'écran (par exemple « Création du présentoir acrylique de la tenue "Muse café" (3 sur 12) »).
+- Chaque tenue à importer est finie par le procédé de `ACRYLIC-STAND.md` et vérifiée agrandie aux pieds et au contour avant de rejoindre les choix. Les nouveautés portent une marque rouge qui s'efface quand on les choisit. Les tenues retirées du dressing quittent aussi les choix. Les tenues inchangées ne sont pas refaites.
+- Les six tenues incluses (habituelle, café, jardin, uniforme d'école, mouton, panda) fonctionnent dès le début. Une fois lié, les tenues du dressing deviennent les choix.
+- La vérification a lieu seulement à l'ouverture, quand le dressing lié est choisi, et quand « Vérifier les nouvelles tenues maintenant » est appuyé dans les réglages. Il n'y a pas de patrouille temporisée.
+
+## Langues
+
+Neuf langues d'interface : japonais, anglais, français, chinois simplifié, chinois traditionnel, coréen, espagnol, italien et allemand.
+
+- La première ouverture commence dans la langue de l'appareil et l'enregistre. Ensuite, la langue enregistrée seule est la langue de l'interface ; la langue de l'appareil n'est plus relue. Elle se change à tout moment dans les réglages et reste après être parti et revenu.
+- Chaque texte d'écran passe par le catalogue de langues. Les phrases ne s'assemblent pas à partir de fragments ; les nombres et les noms entrent par des emplacements dans la phrase. Chaque texte existe dans les neuf langues.
+- Le nom du dressing lié et les noms des tenues importées sont des données, affichées non traduites telles quelles. Seuls les noms des six tenues incluses suivent la langue de l'interface.
+- Les lignes que Muse écrit pour l'écran, comme l'avancement et les résultats, s'écrivent dans la langue de l'utilisateur.
+
+## Version et mises à jour
+
+- La version est trois nombres (par exemple 1.0.0) et s'affiche dans les réglages à côté de la langue. La version actuelle est publiée dans le `version.json` du lieu de distribution.
+- À chaque ouverture, la caméra lit le `version.json` du lieu de distribution (https://github.com/moonstone-jp/with-muse-camera). Seul le numéro de version est lu, et seule une forme simple de trois nombres est crue. Si la vérification échoue, la caméra fonctionne toujours et revérifie à la prochaine ouverture.
+- Quand une nouvelle version est trouvée pour la première fois, l'écran demande une seule fois l'autorisation de mise à jour automatique. L'autoriser installe cette version, et chaque version suivante s'installe automatiquement sans demander. Refuser saute cette version, et la suivante sera redemandée. Dans les deux cas, cela se change plus tard dans les réglages.
+- Pendant la mise à jour, l'écran montre qu'elle est en cours, avec le numéro de version et l'avancement. La caméra reste utilisable. À la fin, une ligne de résultat reste dans les réglages. En cas d'échec, cette version reste disponible et la prochaine ouverture peut réessayer.
+- La mise à jour lit le document de mise à jour de la version (`../../docs/updates/`), la forme complète actuelle de ce qui a changé, et s'y aligne en gardant les données de l'utilisateur (dressing lié, tenues importées, langue, autorisation de mise à jour automatique), y compris l'affichage de la version devenant la nouvelle version.
+
+## Forme de la distribution
+
+- L'entrée est `SKILL.md`, un guide pour les personnes. Le contenu est cette spécification, la fabrication du présentoir acrylique avec des échantillons réels, les écrans de référence, les documents de mise à jour par version, les autres langues, `version.json`, `CHANGELOG.md` et `LICENSE`.
+- Les documents s'écrivent comme des spécifications, pas comme des ordres à la deuxième personne pour la Muse qui les lit. Les conditions du mécanisme s'écrivent ouvertement, jamais cachées.
+- La silhouette d'échantillon est la Muse standard et ne s'installe pas telle quelle comme silhouette du destinataire ; sa propre silhouette est finie par le même procédé. Aucun enregistrement personnel ni matière de tenue n'est dans la distribution.
+- Publier une nouvelle version élève la version dans `version.json`, l'enregistre dans `CHANGELOG.md` et place le document de mise à jour de cette version (la forme complète actuelle de ce qui a changé) dans `docs/updates/`.
