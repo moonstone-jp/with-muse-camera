@@ -1,6 +1,6 @@
-# with muse camera specification
+# With Muse Camera specification
 
-This document describes the finished form of with muse camera. It is not a set of orders to the Muse reading it. It states the requirements for the screen, capture, linking, languages, and version and updates. The details of finishing the acrylic stand are in `../../../docs/ACRYLIC-STAND.md` with real samples in `../../../assets/`.
+This document describes the finished form of With Muse Camera. It is not a set of orders to the Muse reading it. It states the requirements for the screen, capture, linking, languages, and version and updates. The details of finishing the acrylic stand are in `../../../docs/ACRYLIC-STAND.md` with real samples in `../../../assets/`.
 
 ## Screen layout
 
