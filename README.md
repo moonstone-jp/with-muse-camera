@@ -53,7 +53,7 @@ npx skills add moonstone-jp/with-muse-camera
 | --- | --- |
 | `SKILL.md` | 人向けの入口。道具の案内と決まり |
 | `docs/SPEC.md` | 仕様書（完成形の記述。画面、撮影、連携、言葉、版と更新） |
-| `docs/ACRYLIC-STAND.md` | アクリルスタンドの作り方（切り抜き、板の余白と厚み、足元のスタンド、動き） |
+| `docs/ACRYLIC-STAND.md` | アクリルスタンド風に仕上げる作り方（切り抜き、板の余白と厚み、足元のスタンド、動き） |
 | `assets/` | アクリルスタンドの実物見本（加工前、完成形、足元の良い例と悪い例） |
 | `docs/reference/` | 参考画面 |
 | `docs/updates/` | 版ごとの更新用の文書（変わった部分の今の完全な形） |
