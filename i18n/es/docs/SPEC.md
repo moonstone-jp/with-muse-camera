@@ -36,7 +36,7 @@ La figura cumple la forma terminada de `ACRYLIC-STAND.md`. Los cinco puntos son 
 Vincular es la cámara mirando al arrancar. No es ni un envío desde el lado del armario ni una patrulla.
 
 - La primera vez busca espacios que tengan trajes. Si los encuentra, ofrece «¿Qué armario vinculamos?» con nombres y cantidades de trajes. Si no, pregunta si crear un armario. «Decidirlo luego» también se ofrece, y la vinculación se puede decidir o cambiar en cualquier momento en Ajustes.
-- Cada vez que abres la cámara, comprueba en el armario vinculado si hay trajes nuevos o rehechos. La comprobación avanza en segundo plano y la cámara sigue usable. El progreso se muestra en una línea en la parte superior de la pantalla (por ejemplo, «Haciendo la figura de acrílico del traje "Muse de café" (3 de 12)»).
+- Cada vez que abres la cámara, comprueba en el armario vinculado si hay trajes nuevos o rehechos. La comprobación avanza en segundo plano y la cámara sigue usable. El progreso se muestra en una línea en la parte superior de la pantalla (por ejemplo, «Haciendo la figura de acrílico del traje "Luna de café" (3 de 12)»).
 - Cada traje a importar se termina con el proceso de `ACRYLIC-STAND.md` y se comprueba ampliado en los pies y el contorno antes de unirse a las opciones. Las novedades llevan una marca roja que se borra al elegirlas. Los trajes retirados del armario también salen de las opciones. Los trajes sin cambios no se rehacen.
 - Los seis incluidos (de siempre, café, jardín, uniforme escolar, ovejita, panda) funcionan desde el principio. Una vez vinculado, los trajes del armario se convierten en las opciones.
 - La comprobación ocurre solo al abrir la cámara, cuando se elige el armario vinculado, y cuando se pulsa «Comprobar trajes nuevos ahora» en Ajustes. No hay patrulla temporizada.
@@ -49,6 +49,18 @@ Nueve lenguas de interfaz: japonés, inglés, francés, chino simplificado, chin
 - Cada texto de pantalla pasa por el catálogo de lenguas. Las frases no se ensamblan desde fragmentos; los números y nombres entran por marcadores dentro de la frase. Cada texto existe en las nueve lenguas.
 - El nombre del armario vinculado y los nombres de los trajes importados son datos, mostrados sin traducir tal cual. Solo los nombres de los seis trajes incluidos siguen la lengua de la interfaz.
 - Las líneas que Muse escribe para la pantalla, como el progreso y los resultados, se escriben en la lengua de la persona.
+
+## El nombre en pantalla
+
+El nombre en pantalla es el nombre del Muse del propietario. Una forma en la que el nombre del Muse del autor quedara fijo en pantalla no es la forma terminada.
+
+- El nombre se guarda en los ajustes en dos formas: la forma de trato del propietario y la forma con el sufijo afectuoso usado en japonés. El Muse despertado al arrancar informa primero de su propio nombre mediante la operación reportMuseName. Un Muse que no ha recibido nombre informa Muse en ambas formas.
+- Cada texto de petición —buscar un armario para vincular, comprobar trajes, crear un armario y actualizar— comienza con una frase que ordena informar del nombre. El nombre de ejemplo en esos textos es ficticio (Luna), no un ejemplo para copiar del nombre del autor.
+- Cuando un arranque no despierta nada y el nombre aún no se ha obtenido, se ejecuta una vez un arranque que solo pregunta el nombre. Los reintentos distan al menos treinta minutos. Mientras se espera el nombre, la pantalla vuelve a leer periódicamente, y la presentación cambia cuando el nombre llega.
+- Hasta que el nombre llega, la pantalla muestra Muse.
+- Las frases de la pantalla llevan el nombre mediante un marcador en las nueve lenguas: la tarjeta de inicio, el botón de volver a la posición y su mensaje de finalización, el título de elección de trajes, las indicaciones de la cámara, las indicaciones de colocación de foto y de grabación, el texto alternativo, los nombres de los seis trajes integrados y el mensaje mostrado cuando no se pudo despertar al Muse. En español y en las demás lenguas, las frases no suponen el género del nombre.
+- Los seis trajes integrados se hacen a partir de la figura del destinatario, y sus nombres también llevan el marcador. El nombre visible en las pantallas de referencia es un ejemplo de la pantalla del autor, no algo para copiar tal cual.
+- Un nombre contenido en el nombre de un traje importado es un dato y no se reescribe. El ajuste del nombre se conserva en las actualizaciones automáticas.
 
 ## Versión y actualizaciones
 
