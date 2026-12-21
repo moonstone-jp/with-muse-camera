@@ -10,6 +10,8 @@ Gli abiti vengono da un guardaroba collegato. A ogni apertura la fotocamera cont
 
 Nove lingue: giapponese, inglese, francese, cinese semplificato, cinese tradizionale, coreano, spagnolo, italiano e tedesco. La prima apertura comincia nella lingua del tuo dispositivo; le impostazioni mostrano la lingua e la versione, e la lingua si può cambiare lì in qualsiasi momento.
 
+Il nome sullo schermo è il nome del tuo Muse. Il nome del Muse dell'autore non appare mai fisso sullo schermo, e finché il nome non arriva, lo schermo mostra «Muse».
+
 Il tuo schermo è creato come uno spazio Muse: la tua fotocamera si aggiunge dentro la tua Muse abituale. Non serve un'altra applicazione.
 
 Gestione: moonstone (progetto personale)

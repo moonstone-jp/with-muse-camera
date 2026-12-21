@@ -27,6 +27,7 @@ Questa è una guida per te, la persona interessata a with muse camera. Non è un
 - Gli abiti sono importati da un guardaroba collegato. Il controllo comincia all'apertura; gli abiti nuovi o rifatti sono finiti come figurette in acrilico e aggiunti alle scelte. La fotocamera funziona durante il controllo, e le novità portano un segno rosso. Il guardaroba collegato si può cambiare nelle impostazioni. Se nessuno spazio contiene ancora abiti, la prima apertura chiede se creare un guardaroba. Non c'è pattuglia: il controllo avviene solo all'apertura e quando si preme «Controlla ora i nuovi abiti» nelle impostazioni.
 - Sei abiti inclusi funzionano dall'inizio. Una volta collegato, gli abiti del guardaroba diventano le scelte.
 - Nove lingue: giapponese, inglese, francese, cinese semplificato, cinese tradizionale, coreano, spagnolo, italiano e tedesco. La prima apertura comincia nella lingua del tuo dispositivo, e la lingua scelta viene ricordata. Le impostazioni mostrano la lingua e la versione. Il nome del guardaroba collegato e i nomi degli abiti importati sono dati e appaiono così come sono.
+- Il nome sullo schermo è il nome del tuo Muse. Il nome del Muse dell'autore non appare mai fisso sullo schermo. Il tuo Muse, svegliato all'avvio, riferisce il proprio nome e viene conservato nelle impostazioni; finché il nome non arriva, lo schermo mostra «Muse». Il nome visibile nelle schermate di riferimento è un esempio tratto dallo schermo dell'autore.
 
 ## Premesse oneste
 
