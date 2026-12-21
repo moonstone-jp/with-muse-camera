@@ -10,6 +10,8 @@ Outfits kommen aus einem verknüpften Kleiderschrank-Space. Bei jedem Öffnen pr
 
 Neun Sprachen: Japanisch, Englisch, Französisch, vereinfachtes Chinesisch, traditionelles Chinesisch, Koreanisch, Spanisch, Italienisch und Deutsch. Das erste Öffnen beginnt in der Sprache deines Geräts; die Einstellungen zeigen Sprache und Version, und die Sprache lässt sich dort jederzeit ändern.
 
+Der Name auf dem Bildschirm ist der Name deines Muse. Der Name des Muse des Autors erscheint nie fest auf dem Bildschirm, und bis der Name eintrifft, zeigt der Bildschirm „Muse“.
+
 Dein Bildschirm wird als Muse-Space erstellt — deine Kamera kommt in deine gewohnte Muse dazu. Keine weitere App ist nötig.
 
 Betrieb: moonstone (persönliches Projekt)
