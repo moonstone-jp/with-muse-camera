@@ -6,6 +6,8 @@ Other languages live under `i18n/` in the package root; the Japanese original is
 
 In the camera feed or a photo you chose, her figure stands die-cut in a transparent plate with a stand base at her feet. Drag, pinch or tap to place her, then take a photo or record a silent video. The plate has about 0.3 millimetres of visible thickness, the base sits behind her feet so its edge never shows across her boots, and the whole stand bobs gently as one piece.
 
+Magnification is shown to suit the device: a thin magnification slider where zoom capability is handed over, and wide/standard lens switching with digital magnification where there are several rear cameras. Magnifications that cannot be used are not shown. Landscape is switched by hand with a button, because in some environments it cannot be sensed automatically. The whole screen turns; the camera feed does not.
+
 Outfits come from a linked closet space. Each time the camera opens it checks for new outfits and brings any in, finished as acrylic stands, while the camera stays usable. If no space holds outfits yet, the first run asks whether to make a closet.
 
 If you have never made a closet before, ask in the chat: “Make a new outfit and put it in the closet.” Each time you ask, new clothes keep being added, and they join the choices the next time you open the camera.
