@@ -29,6 +29,7 @@ The figure meets the finished form in `ACRYLIC-STAND.md`. The five points are al
 - Choosing a photo makes it the background, with its orientation corrected.
 - A photo composites background and figure to the screen's crop and shows a result screen that can be saved; it also says long-press saves.
 - Video is silent, up to one minute. While recording, a red mark and elapsed time show and the figure can be moved. Camera switching and photo choosing are unavailable while recording, and the screen says so. Where video is unavailable, the screen says so and photo taking still works.
+- Saving follows the environment. Where downloading works, "Save" saves directly. Where program-triggered downloads are not accepted (iPhone, iPad and the like), the captured photo or video stays on the result screen, and pressing "Save" opens the share sheet, where "Save Image" or "Save Video" saves it. The guidance toward the share sheet exists in all nine languages. A form that ends without being able to save is not the completed form.
 - When the camera cannot be used, permission is not granted, or no camera is found, each case gets its own understandable line with guidance toward "Choose a photo".
 
 ## Linking a closet
